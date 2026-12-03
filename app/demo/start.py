@@ -129,10 +129,11 @@ def introduction_html(example: Example, added: bool = False) -> str:
             check = f'Frequency² at π/3: {lattice_frequency(candidate, pi / 3):g}'
         check_html = (f'<p class="candidate-check {"excluded" if index else "compatible"}">{"✕" if index else "✓"} {esc(check)} · '
                       f'{"does not fit" if index else "fits"} the additional evidence</p>') if added else ''
+        long_class = ' class="long"' if long else ''
         cards += (f'<article class="candidate{" excluded" if added and index else ""}">'
                   f'<header><h3>{label}</h3><p>{description}</p><p class="candidate-fit">Fits both initial measurements</p></header>'
                   f'{diagram}<div class="candidate-prediction"><span>{target}</span>'
-                  f'<strong{" class=\"long\"" if long else ""}>{prediction}</strong></div>{check_html}</article>')
+                  f'<strong{long_class}>{prediction}</strong></div>{check_html}</article>')
     conclusion = (f'<div class="intro-conclusion" aria-live="polite"><span class="tag tag-recorded">Recorded model conclusion · our summary</span>'
                   f'<p>{result}</p><p><b>Your next step.</b> {next_step}</p></div>') if added else ''
     if thermal:
