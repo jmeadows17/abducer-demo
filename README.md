@@ -20,6 +20,9 @@ consequences are computed when you ask, by the functions the evaluation used. No
 calls a language model, needs an account or an API key, or uses the network after
 installation, unless you enter a key in *Run a round*.
 
+**Video:** a 145-second captioned walkthrough,
+[abducer-demo-silent.mp4](https://github.com/jmeadows17/abducer-demo/releases/download/naacl2027-demo/abducer-demo-silent.mp4) (13 MB).
+
 ## Install and run
 
 Python 3.11 or later. Either route takes about two minutes.
