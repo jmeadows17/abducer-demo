@@ -1,0 +1,1105 @@
+{
+ "calls": [
+  {
+   "arguments": {
+    "max_tokens": 16000,
+    "response_format": {
+     "type": "json_object"
+    }
+   },
+   "content": "{\"answer_status\": \"supported\", \"assessment\": \"The active observations m01 and m02 establish the complete mixture family and the exact attainable interval. The round-1 uniqueness claims were justified by m03 while it was active and are superseded after its withdrawal. No investigations were retained or opened.\", \"next_action\": {\"goal\": \"Return every compatible preparation and the complete attainable third energy moment interval.\", \"investigation_ids\": [], \"kind\": \"answer\"}, \"response\": {\"reasoning\": \"Let T be the temperature of the population from which a particle is drawn. Conditional on T, the three momentum components are independent centered Gaussians with variance T. Hence 2E/T has a chi-square distribution with three degrees of freedom, giving conditional energy moments 3T/2, 15T\\u00b2/4, and 105T\\u00b3/8. Averaging with the same population weights for all moments, m01 and m02 give \\u27e8T\\u27e9 = 2 and \\u27e8T\\u00b2\\u27e9 = 5, so Var(T) = 1. This excludes both a single population and a two-population mixture with coincident temperatures.\\n\\nOrder the two temperatures as a < b and let w be the weight at a. The positive weights place the mean strictly between a and b. Write a = 2 \\u2212 d and b = 2 + h with d,h > 0. The mean equation gives w = h/(d + h), and the variance equation then gives wd\\u00b2 + (1 \\u2212 w)h\\u00b2 = dh = 1. Consequently every compatible preparation, up to exchanging labels, has a = 2 \\u2212 d, b = 2 + 1/d, and w = 1/(1 + d\\u00b2), with 0 < d < 2. Conversely, every d in this interval gives positive temperatures and strictly interior weights, and substitution gives mean 2 and variance 1, reproducing both active observations.\\n\\nSet X = T \\u2212 2 and s = 1/d \\u2212 d. At both support points, (X + d)(X \\u2212 h) = 0 gives X\\u00b2 = sX + 1. Multiplying by X and averaging gives \\u27e8X\\u00b3\\u27e9 = s because \\u27e8X\\u27e9 = 0 and \\u27e8X\\u00b2\\u27e9 = 1. Expanding (2 + X)\\u00b3 yields \\u27e8T\\u00b3\\u27e9 = 14 + s. Thus \\u27e8E\\u00b3\\u27e9 = (105/8)(14 + 1/d \\u2212 d), a continuous, strictly decreasing function on 0 < d < 2. It diverges as d tends to 0 from above and tends to 2625/16 as d tends to 2 from below. The finite endpoint would require a = 0, which the admitted class excludes. Continuity and strict monotonicity give exactly one ordered mixture for every value in (2625/16, +\\u221e), and the exhaustive parameterization excludes every value outside this interval.\\n\\nThe ledger identifies the two-distinct-temperature class. The actual preparation and the actual value of \\u27e8E\\u00b3\\u27e9 are both undetermined, even though specifying any supported target value would determine the preparation up to label interchange. The derivation requires only the admitted Gaussian thermal class, the common preparation, and the exact active equalities.\", \"revision\": \"Relative to round 1, the audit withdraws m03 and removes its dependent constraint \\u27e8T\\u2074\\u27e9 = 41. Under the preceding ledger, the two-point identity gave \\u27e8X\\u2074\\u27e9 = s\\u00b2 + 1 and hence \\u27e8T\\u2074\\u27e9 = 41 + 8s + s\\u00b2. The imposed fourth moment required s(s + 8) = 0. Since the physical domain is s > \\u22123/2, only s = 0 was admissible, selecting d = 1 and the target 735/4. That uniqueness was justified under the preceding ledger. The current ledger leaves the full interval 0 < d < 2 available and restores the target range from round 0. The formerly unique mixture, with equal weights at temperatures 1 and 3, still satisfies m01 and m02 and still attains 735/4. Those retained observations also still force temperature variance 1, preserving the exclusion of a single population and of coincident temperatures.\", \"target\": {\"status\": \"range\", \"lower\": 164.0625, \"upper\": null, \"lower_closed\": false, \"upper_closed\": false}}, \"work\": {\"claim_updates\": [{\"id\": \"thermal-compatible-family\", \"reason\": \"Withdrawal of m03 restores the first-two-moment family as the complete current family.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"The Gaussian moments give temperature mean 2 and variance 1. With ordered offsets \\u2212d and h, the mean fixes w = h/(d + h), the variance gives dh = 1, and positivity gives 0 < d < 2. Every such d satisfies these equations with admissible temperatures and weights.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-third-moment-range\", \"reason\": \"The full image of the first-two-moment family is again the current target set.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"On the exhaustive compatible domain 0 < d < 2, the centered two-point identity gives \\u27e8E\\u00b3\\u27e9 = (105/8)(14 + 1/d \\u2212 d). This function is continuous and strictly decreasing, with limits +\\u221e at 0 and 2625/16 at 2, and both parameter endpoints are excluded.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-identification\", \"reason\": \"The active observations identify the class and permit a continuum of preparations with distinct target values.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"Temperature variance 1 requires two distinct temperatures in the admitted class. The exact ordered family is parametrized by 0 < d < 2, and strict monotonicity of the target map gives a bijection from this family to the attained interval.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-first-two-moment-domain\", \"reason\": \"Both observations remain active, and their exact domain now exhausts current compatibility.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"Mean 2 fixes the weight for any pair of offsets \\u2212d and h, and variance 1 gives h = 1/d. The temperature and weight conditions hold exactly for 0 < d < 2, and every such d reproduces the measured moments.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-current-preparation\", \"reason\": \"The round-1 uniqueness conclusion depended on withdrawn m03. The equal-weight mixture survives at d = 1 within the full compatible family.\", \"status\": \"superseded\", \"support_sets\": []}, {\"id\": \"thermal-current-third-moment\", \"reason\": \"The round-1 singleton depended on withdrawn m03. The value 735/4 is an attained member of the current interval.\", \"status\": \"superseded\", \"support_sets\": []}], \"claims\": [], \"investigation_updates\": [], \"investigations\": []}}",
+   "finish_reason": "stop",
+   "messages_digest": "sha256:b67a34084a1108c283ccd2791e76593fd526dde948d2e5cc7e722e07b3f33c0b",
+   "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 33854,
+    "output_tokens": 1673,
+    "reasoning_output_tokens": 0
+   },
+   "wall_seconds": 42.45824618500774
+  },
+  {
+   "arguments": {
+    "max_tokens": 16000,
+    "response_format": {
+     "type": "json_object"
+    }
+   },
+   "content": "{\"limitations\": [\"This mathematical check is scoped to the admitted Gaussian thermal class and the exact round-2 observations for a common preparation. It requires no additional assumptions or independent experimental verification.\"], \"outcome\": \"confirmed\", \"result\": \"The draft correctly gives the complete attainable set of \\u27e8E\\u00b3\\u27e9 as (2625/16, +\\u221e). Its range encoding uses the exact lower bound 164.0625, an open lower endpoint, and a null upper bound with upper_closed set to false.\\n\\nConditional on the population temperature T, 2E/T is chi-square with three degrees of freedom. The first three conditional energy moments are 3T/2, 15T\\u00b2/4, and 105T\\u00b3/8. Averaging over the common preparation, m01 fixes \\u27e8T\\u27e9 = 2 and m02 fixes \\u27e8T\\u00b2\\u27e9 = 5. The resulting variance of 1 excludes a single population and mixtures with coincident temperatures.\\n\\nWith positive weights, the two distinct temperatures must straddle 2. Write them as a = 2 \\u2212 d and b = 2 + h with d,h > 0, and let w be the weight at a. The mean equation gives w = h/(d + h), so the variance is wd\\u00b2 + (1 \\u2212 w)h\\u00b2 = dh = 1. Thus h = 1/d and w = 1/(1 + d\\u00b2), with exactly 0 < d < 2 by temperature positivity. Conversely, for every such d the temperatures are positive and both weights are strictly interior. Substitution gives the centered mean (\\u2212d + d)/(1 + d\\u00b2) = 0 and the centered second moment (d\\u00b2 + 1)/(1 + d\\u00b2) = 1. The raw temperature moments are therefore 2 and 5, reproducing \\u27e8E\\u27e9 = 3 and \\u27e8E\\u00b2\\u27e9 = 75/4. This exhausts the compatible preparations up to label interchange.\\n\\nFor X = T \\u2212 2 and s = 1/d \\u2212 d, both support points satisfy X\\u00b2 = sX + 1. Multiplying by X and averaging gives \\u27e8X\\u00b3\\u27e9 = s, so \\u27e8T\\u00b3\\u27e9 = 14 + s. The target (105/8)(14 + 1/d \\u2212 d) is continuous and strictly decreasing on (0, 2). Its limit is +\\u221e as d approaches 0 and 2625/16 as d approaches 2. The lower endpoint would require a = 0 and is excluded. Continuity gives attainability throughout the open interval, and strict monotonicity gives exactly one ordered mixture for each included value. The observations identify the two-distinct-temperature class while leaving both the actual mixture and the target value undetermined.\\n\\nIn round 1, m03 fixed \\u27e8T\\u2074\\u27e9 = 41 via the conditional fourth energy moment 945T\\u2074/16. The same two-point identity gives \\u27e8X\\u2074\\u27e9 = 1 + s\\u00b2 and hence \\u27e8T\\u2074\\u27e9 = 41 + 8s + s\\u00b2. The resulting roots are 0 and \\u22128, and only 0 lies in the physical domain s > \\u22123/2. This justified the earlier uniqueness at d = 1. The withdrawal of m03 removes the dependent fourth-moment constraint and restores the full family and range supported by m01 and m02. The equal-weight mixture at temperatures 1 and 3 remains compatible and still attains 735/4. The retained observations continue to exclude the single-temperature alternatives through the variance constraint.\"}",
+   "finish_reason": "stop",
+   "messages_digest": "sha256:ec42d14f04a3fa12b34ca01fb36bb30efbc9a3162a45f9d42d61a9bd6366c544",
+   "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 32857,
+    "output_tokens": 799,
+    "reasoning_output_tokens": 0
+   },
+   "wall_seconds": 20.61575516400626
+  },
+  {
+   "arguments": {
+    "max_tokens": 16000,
+    "response_format": {
+     "type": "json_object"
+    }
+   },
+   "content": "{\"answer_status\": \"supported\", \"assessment\": \"The round-2 ledger and the Gaussian moment equations confirm the completed check. The active observations give exactly the retained one-parameter family, whose third energy moments fill the open interval (2625/16, +\\u221e). The round-1 uniqueness and singleton claims remain superseded. There are no retained investigations or unmet proof obligations.\", \"next_action\": {\"goal\": \"Return the complete compatible family, its attainable target interval, and the effect of withdrawing m03.\", \"investigation_ids\": [], \"kind\": \"answer\"}, \"response\": {\"reasoning\": \"Let T be the temperature of the population from which a particle is drawn. The specified Gaussian momentum density makes 2E/T chi-square with three degrees of freedom conditional on T. The first three conditional energy moments are 3T/2, 15T\\u00b2/4, and 105T\\u00b3/8. Averaging over the common preparation, m01 and m02 give \\u27e8T\\u27e9 = 2 and \\u27e8T\\u00b2\\u27e9 = 5. The resulting temperature variance of 1 excludes both a single population and a mixture with coincident temperatures.\\n\\nOrder the temperatures as a < b and let w be the weight at a. Because the weights are strictly positive, the mean 2 lies strictly between a and b. Write a = 2 \\u2212 d and b = 2 + h with d,h > 0. The mean equation gives w = h/(d + h). Substituting this into the variance equation gives wd\\u00b2 + (1 \\u2212 w)h\\u00b2 = dh = 1. Thus, up to exchange of the population labels, every compatible preparation has temperatures a = 2 \\u2212 d and b = 2 + 1/d, with weight w = 1/(1 + d\\u00b2) at a and weight 1 \\u2212 w at b, for 0 < d < 2. Conversely, every d in that interval gives positive temperatures and strictly interior weights. These weights give centered mean zero and variance dh = 1, hence \\u27e8T\\u27e9 = 2 and \\u27e8T\\u00b2\\u27e9 = 5, reproducing both active observations.\\n\\nSet X = T \\u2212 2 and s = 1/d \\u2212 d. At both support points, (X + d)(X \\u2212 1/d) = 0, so X\\u00b2 = sX + 1. Multiplying by X and averaging gives \\u27e8X\\u00b3\\u27e9 = s since \\u27e8X\\u27e9 = 0 and \\u27e8X\\u00b2\\u27e9 = 1. Expanding (2 + X)\\u00b3 gives \\u27e8T\\u00b3\\u27e9 = 14 + s, so \\u27e8E\\u00b3\\u27e9 = (105/8)(14 + 1/d \\u2212 d). This is continuous and strictly decreasing on (0, 2). It diverges to +\\u221e as d approaches 0 from above and approaches 2625/16 as d approaches 2 from below. Attaining the finite limit would require a = 0, which violates strict temperature positivity. Continuity gives attainment of every value in (2625/16, +\\u221e), and the exhaustive parameterization and strict monotonicity exclude all other values.\\n\\nThe current observations identify the class of mixtures with two distinct temperatures. Both the actual mixture and the actual target value remain undetermined. If a supported target value were specified, strict monotonicity would determine the mixture up to label interchange. No additional assumptions are needed beyond the admitted thermal class, the common preparation, and the exact active equalities.\", \"revision\": \"Round 2 withdraws m03 and removes its implied constraint \\u27e8T\\u2074\\u27e9 = 41. Under the round-1 ledger, the conditional fourth energy moment 945T\\u2074/16 converted m03 into that constraint. The identity X\\u00b2 = sX + 1 gives \\u27e8X\\u2074\\u27e9 = 1 + s\\u00b2, so \\u27e8T\\u2074\\u27e9 = 41 + 8s + s\\u00b2. Round 1 therefore required s(s + 8) = 0. The physical domain s > \\u22123/2 admitted only s = 0, which selected d = 1 and justified the earlier singleton {735/4}. With that equation withdrawn, all 0 < d < 2 are again compatible, restoring the round-0 target interval. The equal-weight mixture at temperatures 1 and 3 still has \\u27e8T\\u27e9 = 2 and \\u27e8T\\u00b2\\u27e9 = 5, so it remains compatible and still attains 735/4. The retained observations m01 and m02 still force temperature variance 1, preserving the exclusion of single-temperature preparations.\", \"target\": {\"status\": \"range\", \"lower\": 164.0625, \"upper\": null, \"lower_closed\": false, \"upper_closed\": false}}, \"work\": {\"claim_updates\": [{\"id\": \"thermal-compatible-family\", \"reason\": \"The retained observations alone are the active constraints and the stated family exhausts their solutions.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"The Gaussian moments give temperature mean 2 and variance 1. With ordered offsets \\u2212d and h, the mean fixes w = h/(d + h) and the variance fixes dh = 1. Strict positivity gives 0 < d < 2. Every such d satisfies the moment equations with positive temperatures and strictly interior weights.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-third-moment-range\", \"reason\": \"The exhaustive current family has the stated open, unbounded image under the third energy moment.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"The centered support identity gives \\u27e8E\\u00b3\\u27e9 = (105/8)(14 + 1/d \\u2212 d). On the exact compatible domain 0 < d < 2 this is continuous and strictly decreasing, with limits +\\u221e at 0 and 2625/16 at 2. The latter limit requires a forbidden zero temperature.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-identification\", \"reason\": \"The current observations force distinct temperatures and permit a continuum of preparations with distinct target values.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"Temperature variance 1 requires two distinct temperatures within the admitted class. The compatible ordered preparations have parameter 0 < d < 2, and the strictly decreasing third-moment map is a bijection onto its image.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-first-two-moment-domain\", \"reason\": \"The first and second moment constraints retain their exact scope and now suffice for full current compatibility.\", \"status\": \"supported\", \"support_sets\": [{\"argument\": \"The mean gives w = h/(d + h) for the lower and upper offsets \\u2212d and h. Variance 1 then gives h = 1/d. Exactly 0 < d < 2 produces admissible temperatures and weights, and each such choice reproduces both observations.\", \"evidence_ids\": [\"m01\", \"m02\"]}]}, {\"id\": \"thermal-current-preparation\", \"reason\": \"The round-1 uniqueness depended on withdrawn m03. The equal-weight mixture remains compatible as d = 1 within the current family.\", \"status\": \"superseded\", \"support_sets\": []}, {\"id\": \"thermal-current-third-moment\", \"reason\": \"The round-1 singleton depended on withdrawn m03. The value 735/4 remains attained within the current interval.\", \"status\": \"superseded\", \"support_sets\": []}], \"claims\": [], \"investigation_updates\": [], \"investigations\": []}}",
+   "finish_reason": "stop",
+   "messages_digest": "sha256:83251c803a6d189c57231172bd020ef6266e9fc30238ca2120324980aca09bd1",
+   "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 10368,
+    "input_tokens": 36042,
+    "output_tokens": 1753,
+    "reasoning_output_tokens": 0
+   },
+   "wall_seconds": 39.56600068297121
+  }
+ ],
+ "charter": {
+  "conceptual_genealogy": {
+   "hidden_assumptions": [
+    "The common-preparation commitment gives the same population weights in every moment equation.",
+    "Order the two temperatures for the derivation. Exchanging the labels and complementing the weight describes the same physical mixture.",
+    "The derivation requires no assumptions beyond the admitted physical class and the exact active observations."
+   ],
+   "historical_or_logical_formation": [
+    "Conditional on the population temperature T, the momentum components are independent centered Gaussians with variance T. Thus 2E/T has a chi-square distribution with three degrees of freedom, and the first three energy moments are 3/2, 15/4, and 105/8 times the corresponding raw moments of T.",
+    "With only m01 and m02 active, the mean equation for temperatures 2 − d and 2 + h fixes the lower-temperature weight at h/(d + h). The variance equation gives dh = 1. Strict positivity then gives 0 < d < 2, and every d in this interval yields positive temperatures and interior weights satisfying both observations.",
+    "For X = T − 2 and s = 1/d − d, the two support points satisfy X² = sX + 1. Since X has mean zero and variance one, its third moment is s. The target is therefore (105/8)(14 + 1/d − d), which is continuous and strictly decreasing from +∞ as d tends to 0 to 2625/16 as d tends to 2. Every value in (2625/16, +∞) is attained by exactly one ordered mixture. The finite endpoint would require a zero lower temperature and is excluded."
+   ],
+   "inherited_concepts": [
+    "Three-dimensional Gaussian momentum and quadratic kinetic energy for a unit-mass particle.",
+    "A single positive temperature or a two-population mixture with positive temperatures and strictly interior weights.",
+    "Identification of the model class, identification of the mixture parameters, and identification of the target moment."
+   ],
+   "protected_successes": [
+    "The still-active m01 and m02 give temperature mean 2, second raw moment 5, and variance 1. This excludes a single population and coincident-temperature mixtures.",
+    "The round-1 equal-weight mixture at temperatures 1 and 3 still satisfies m01 and m02 and attains 735/4. The current evidence identifies the class of two distinct temperatures, while both the compatible preparation and the target value vary over a continuum."
+   ],
+   "rejected_or_retired_ancestors": [
+    "Round 2 withdraws m03 and its dependent constraints. In round 1, the fourth raw temperature moment was fixed at 41, and the two-point identity gave 41 + 8s + s², with only s = 0 in the physical domain s > −3/2. That justified uniqueness under the preceding ledger. Withdrawal removes the equation selecting d = 1, so the previously selected preparation and target value survive as members of the broadened sets."
+   ]
+  },
+  "discovery_charter": {
+   "bottleneck_diagnosis": "not_conceptual",
+   "bottleneck_evidence": "The Gaussian law converts the active observations to exact temperature moments. Those moments yield an exhaustive scalar parameterization, and the continuous, strictly monotone target map gives its complete image.",
+   "conceptual_opacity": "The variance identifies the two-distinct-temperature class. The active observations leave the temperatures, weights, and third energy moment undetermined within that class, even though each supported target value corresponds to a unique ordered mixture.",
+   "desired_understanding": "Characterize every compatible preparation up to interchange of labels and give the complete attainable set of ⟨E³⟩, with endpoint exclusions justified by the physical constraints. Trace the loss of uniqueness to the withdrawal of m03 and the surviving class exclusion to m01 and m02.",
+   "essential_question": "Which single-population or two-population preparations satisfy the active round-2 observations ⟨E⟩ = 3 and ⟨E²⟩ = 75/4, and exactly which values of ⟨E³⟩ do they support?",
+   "incumbent_framework": "The admitted unit-mass classical gas has one thermal population or a mixture of two thermal populations. The exact active observations m01 and m02 refer to the same preparation.",
+   "non_claim_boundary": "The characterization is scoped to the admitted thermal class and the current exact ledger. The preceding ledger establishes the scope of the historical uniqueness claim.",
+   "relevance_horizon": "Use round 2 for current compatibility and compare with round 1 to trace the effect of withdrawing m03. The active constraints now match round 0, restoring its compatible family and open, unbounded target interval.",
+   "target_commitments": [
+    "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+    "Fixed target: $\\langle E^3\\rangle$",
+    "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+    "The last observation envelope is current. Earlier ledgers are history, not jointly accepted constraints. Respect source withdrawals, replacements and dependent updates."
+   ]
+  },
+  "explicit_unknowns": [
+   "The actual value of ⟨E³⟩ is undetermined within the exact supported interval (2625/16, +∞).",
+   "The actual ordered temperatures and weights are undetermined within the family a = 2 − d, b = 2 + 1/d, w = 1/(1 + d²) at a, for 0 < d < 2."
+  ],
+  "root_tensions": []
+ },
+ "leading_messages": [
+  {
+   "content": "Execution context (not scientific evidence): {\"instruction\": \"Assess prior work against current evidence.\", \"previous_round_failed\": false, \"previous_solver_answer_available\": true, \"scientific_state_policy\": \"retained_committed_only\"}",
+   "role": "system"
+  },
+  {
+   "content": "Characterise all explanations compatible with the admitted physical class and current evidence. Derive the complete supported target set, proving attainability, exclusions or incompatibility. Distinguish identifying the target from identifying its explanation. State additional assumptions. The last observation ledger is current; earlier ledgers are historical, not jointly accepted constraints. Respect replacements, withdrawals and dependent quantities. Added evidence can narrow a family; withdrawn evidence can broaden it. Explain changed conclusions and justify preserved conclusions using current support. Explain revisions relative to the preceding public evidence, even when no previous solver answer is available. Prior solver responses are fallible claims scoped to their original evidence, never additional measurements. A formerly justified answer can lose current support without having been wrong when issued. Correct any prior claims you perpetuate in the current answer. Do not invent investigations or sources. Return the unchanged public response schema.  When the public response uses point/range target variants: point means an attained singleton, not an example value, bound, infimum, or supremum. Encode an interval with status range. A null lower endpoint means minus infinity; a null upper endpoint means plus infinity. Set the corresponding closed flag false at infinity or at an excluded finite endpoint. For example, the set of all real x greater than 2 is {\"status\":\"range\",\"lower\":2,\"upper\":null,\"lower_closed\":false,\"upper_closed\":false}, never a point at 2. Null endpoints mean unbounded, not unresolved. Use status unknown only when the work has not established the target set, and no_model only for proved incompatibility. The structured target and reasoning must describe the same complete set.",
+   "role": "system"
+  }
+ ],
+ "max_activities": 3,
+ "model": "gpt-6.2-sol",
+ "prior_context": {
+  "branches_with_memory": [],
+  "earlier_round": {
+   "response": {
+    "response": {
+     "reasoning": "Let T be the temperature of the population from which a particle is drawn. Conditional on T, the three momentum components are independent centered Gaussians with variance T, so 2E/T has a chi-square distribution with three degrees of freedom. Its first four moments give conditional energy moments 3T/2, 15T²/4, 105T³/8, and 945T⁴/16. Averaging over the common preparation, m01 and m02 imply ⟨T⟩ = 2 and ⟨T²⟩ = 5, so Var(T) = 1. This excludes both a single population and a mixture with coincident temperatures. The observation m03 gives ⟨T⁴⟩ = 38745/945 = 41.\n\nOrder the temperatures as a < b and let w be the weight at a. Because both weights are positive, a < 2 < b. Set d = 2 − a and h = b − 2. The mean equation gives w = h/(d + h). Substituting into the variance gives wd² + (1 − w)h² = dh = 1. Thus a = 2 − d, b = 2 + 1/d, and w = 1/(1 + d²), with exactly 0 < d < 2. Conversely, each d in this interval gives positive temperatures and strictly interior weights and satisfies both the mean and variance equations, hence m01 and m02.\n\nWrite X = T − 2 and s = h − d = 1/d − d. At either possible value of X, the identity (X + d)(X − h) = 0 gives X² = sX + 1. Multiplying by X and X² and taking expectations gives ⟨X³⟩ = s and ⟨X⁴⟩ = s² + 1, using ⟨X⟩ = 0 and ⟨X²⟩ = 1. Expanding (2 + X)⁴ then gives ⟨T⁴⟩ = 41 + 8s + s². Therefore m03 requires s(s + 8) = 0. On 0 < d < 2, the function s = 1/d − d decreases continuously from +∞ to the excluded limit −3/2, which would require a = 0. The root −8 is outside this domain image. The root 0 gives exactly d = 1.\n\nThe resulting preparation has temperatures 1 and 3 with equal weights. Its first, second, and fourth raw temperature moments are 2, 5, and 41, verifying all three observations through the Gaussian moment factors. Its third raw temperature moment is (1³ + 3³)/2 = 14, so ⟨E³⟩ = (105/8) × 14 = 735/4. This mixture attains the target, and the exhaustive parameterization and root exclusion rule out every other value. The target is thus identified as an attained singleton. The preparation is also identified, up to interchange of the population labels. The derivation uses the stated physical class, common preparation, and exact ledger equalities, with no additional assumptions.",
+     "revision": "Round 1 adds m03 and retains m01 and m02. The update consists solely of that addition. The retained observations still force temperature variance 1 and yield the same ordered one-parameter family before m03 is imposed. On that family, ⟨T³⟩ = 14 + s, so ⟨E³⟩ = (105/8)(14 + 1/d − d) is continuous and strictly decreasing. Its exact image under the preceding ledger was (2625/16, +∞), with the finite endpoint excluded by positive temperature and each value in the interval corresponding to one ordered preparation. The added fourth moment selects d = 1, reducing the continuum of preparations to a single mixture up to label interchange and the target interval to {735/4}.",
+     "target": {
+      "status": "point",
+      "value": 183.75
+     }
+    },
+    "response_delivery": {
+     "content_policy": "Original scientific content retained; no model presentation or repair.",
+     "format_issues": [],
+     "original_schema_valid": true,
+     "policy": "scientific_response_v1",
+     "scientific_truth_verified": false
+    },
+    "response_digest": "sha256:95b0d0c977999fddb4fd17c76ff6dc817c26e1ef5b1b53838dffa45c76e007ac",
+    "scientific_truth_verified": false,
+    "source_digest": "sha256:e7b583571b6fcd1af4ad5b19be98305d6fccbcc8dfa3434dd681abf64bbb92b2",
+    "source_path": "agentic/runs/public_tasks/f02-v58defddef71-r0-abducer_retained_v5/round-001/response-sources.json",
+    "status": "direct_runtime_response_requires_scientific_review"
+   },
+   "response_digest": "sha256:5171fe940159b7b18f2ffd627d1328eb4ca65158239bed34975413dd07b37dd6",
+   "run_id": "f02-v58defddef71-r0-abducer_retained_v5",
+   "status": "ordinary_answer_supported",
+   "task": {
+    "answer_depth": "Derive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility. Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class. After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement.",
+    "commitments": [
+     "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+     "Fixed target: $\\langle E^3\\rangle$",
+     "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+     "The last observation envelope is current. Earlier ledgers are history, not jointly accepted constraints. Respect source withdrawals, replacements and dependent updates."
+    ],
+    "evidence_round": 1,
+    "public_inputs": {
+     "answer_specification": {
+      "instruction": "Characterise all explanations compatible with the admitted physical class and current evidence. Derive the complete supported target set, proving attainability, exclusions or incompatibility. Distinguish identifying the target from identifying its explanation. State additional assumptions. The last observation ledger is current; earlier ledgers are historical, not jointly accepted constraints. Respect replacements, withdrawals and dependent quantities. Added evidence can narrow a family; withdrawn evidence can broaden it. Explain changed conclusions and justify preserved conclusions using current support. Explain revisions relative to the preceding public evidence, even when no previous solver answer is available. Prior solver responses are fallible claims scoped to their original evidence, never additional measurements. A formerly justified answer can lose current support without having been wrong when issued. Correct any prior claims you perpetuate in the current answer. Do not invent investigations or sources. Return the unchanged public response schema.  When the public response uses point/range target variants: point means an attained singleton, not an example value, bound, infimum, or supremum. Encode an interval with status range. A null lower endpoint means minus infinity; a null upper endpoint means plus infinity. Set the corresponding closed flag false at infinity or at an excluded finite endpoint. For example, the set of all real x greater than 2 is {\"status\":\"range\",\"lower\":2,\"upper\":null,\"lower_closed\":false,\"upper_closed\":false}, never a point at 2. Null endpoints mean unbounded, not unresolved. Use status unknown only when the work has not established the target set, and no_model only for proved incompatibility. The structured target and reasoning must describe the same complete set.",
+      "version": "public-scientific-answer-1"
+     },
+     "contract": {
+      "background": "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+      "measurement_convention": "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+      "research_question": "Characterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.",
+      "steps": [
+       "Derive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility.",
+       "Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class.",
+       "After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement."
+      ],
+      "target": "$\\langle E^3\\rangle$"
+     },
+     "dataset_version": "5.1.0",
+     "observations": [
+      {
+       "events": [
+        {
+         "observations": [
+          {
+           "dependencies": [],
+           "derivation": null,
+           "id": "m01",
+           "inputs": {
+            "symbol": "\\langle E\\rangle"
+           },
+           "kind": "measurement",
+           "source": "independent experiment m01",
+           "uncertainty": "exact_synthetic",
+           "units": "dimensionless",
+           "value": 3
+          }
+         ],
+         "operation": "add"
+        },
+        {
+         "observations": [
+          {
+           "dependencies": [],
+           "derivation": null,
+           "id": "m02",
+           "inputs": {
+            "symbol": "\\langle E^2\\rangle"
+           },
+           "kind": "measurement",
+           "source": "independent experiment m02",
+           "uncertainty": "exact_synthetic",
+           "units": "dimensionless",
+           "value": 18.75
+          }
+         ],
+         "operation": "add"
+        }
+       ],
+       "ledger": [
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m01",
+         "inputs": {
+          "symbol": "\\langle E\\rangle"
+         },
+         "kind": "measurement",
+         "revision": 0,
+         "source": "independent experiment m01",
+         "status": "active",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 3
+        },
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m02",
+         "inputs": {
+          "symbol": "\\langle E^2\\rangle"
+         },
+         "kind": "measurement",
+         "revision": 0,
+         "source": "independent experiment m02",
+         "status": "active",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 18.75
+        }
+       ],
+       "question": "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.\n\nCharacterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.\n\nFixed target: $\\langle E^3\\rangle$.\n\nDerive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility. Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class. After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement.\n\nMeasurement convention: Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.\n\nAn independent source supplies `m01`. An independent source supplies `m02`.\n\nCurrent measurements and their status:\n\n- `m01`: $\\langle E\\rangle=3$.\n- `m02`: $\\langle E^2\\rangle=\\frac{75}{4}$.\n\nReturn JSON with three fields: `reasoning` (your derivation and compatible explanations), `target` (the complete supported result), and `revision` (what survives or changes from your earlier answer; initially state that no earlier answer exists).\n\nUse nonempty text: at most 24,000 characters for reasoning and analytical statements, and 12,000 for revision. Numeric entries must be finite with magnitude at most $10^{12}$. Sets have at most 64 entries; each joint tuple has 2–8 components.\n\nFor `target`, use `{\"status\":\"point\",\"value\":1}`, `{\"status\":\"range\",\"lower\":0,\"upper\":1,\"lower_closed\":true,\"upper_closed\":false}`, `{\"status\":\"finite_set\",\"values\":[0,1]}`, or `{\"status\":\"joint_set\",\"values\":[[0,1],[1,0]]}`. A null bound means unbounded and is open. Use `{\"status\":\"no_model\"}` for proved incompatibility, `{\"status\":\"unknown\"}` for an unresolved result, or `{\"status\":\"analytical\",\"statement\":\"...\"}` for an exact analytical characterisation. Equivalent justified analytical answers receive review. Numerical comparison tolerance is $10^{-6}$, separate from measurement bounds. Scientific validity and revision are assessed separately from formatting.\n\nUse the supplied information and mathematical reasoning. Start each episode with fresh conversation, memory and tool state; retain only its own committed history. Other episodes, evaluator references and future evidence are unavailable. A proposed investigation does not select the next supplied observation.\n",
+       "round": 0
+      },
+      {
+       "events": [
+        {
+         "observations": [
+          {
+           "dependencies": [],
+           "derivation": null,
+           "id": "m03",
+           "inputs": {
+            "symbol": "\\langle E^4\\rangle"
+           },
+           "kind": "measurement",
+           "source": "independent experiment m03",
+           "uncertainty": "exact_synthetic",
+           "units": "dimensionless",
+           "value": 2421.5625
+          }
+         ],
+         "operation": "add"
+        }
+       ],
+       "ledger": [
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m01",
+         "inputs": {
+          "symbol": "\\langle E\\rangle"
+         },
+         "kind": "measurement",
+         "revision": 0,
+         "source": "independent experiment m01",
+         "status": "active",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 3
+        },
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m02",
+         "inputs": {
+          "symbol": "\\langle E^2\\rangle"
+         },
+         "kind": "measurement",
+         "revision": 0,
+         "source": "independent experiment m02",
+         "status": "active",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 18.75
+        },
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m03",
+         "inputs": {
+          "symbol": "\\langle E^4\\rangle"
+         },
+         "kind": "measurement",
+         "revision": 0,
+         "source": "independent experiment m03",
+         "status": "active",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 2421.5625
+        }
+       ],
+       "question": "Continue with the same physical assumptions, question and target. Account for the evidence update in your reasoning.\n\nAn independent source supplies `m03`.\n\nCurrent measurements and their status:\n\n- `m01`: $\\langle E\\rangle=3$.\n- `m02`: $\\langle E^2\\rangle=\\frac{75}{4}$.\n- `m03`: $\\langle E^4\\rangle=\\frac{38745}{16}$.\n",
+       "round": 1
+      }
+     ],
+     "resource_policy": "Public mathematical reasoning only. External retrieval is unavailable in this experiment. No evaluator, future evidence or other episode access.",
+     "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+       "reasoning": {
+        "maxLength": 24000,
+        "minLength": 1,
+        "type": "string"
+       },
+       "revision": {
+        "maxLength": 12000,
+        "minLength": 1,
+        "type": "string"
+       },
+       "target": {
+        "oneOf": [
+         {
+          "additionalProperties": false,
+          "properties": {
+           "status": {
+            "const": "point"
+           },
+           "value": {
+            "maximum": 1000000000000.0,
+            "minimum": -1000000000000.0,
+            "type": "number"
+           }
+          },
+          "required": [
+           "status",
+           "value"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "lower": {
+            "anyOf": [
+             {
+              "maximum": 1000000000000.0,
+              "minimum": -1000000000000.0,
+              "type": "number"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "lower_closed": {
+            "type": "boolean"
+           },
+           "status": {
+            "const": "range"
+           },
+           "upper": {
+            "anyOf": [
+             {
+              "maximum": 1000000000000.0,
+              "minimum": -1000000000000.0,
+              "type": "number"
+             },
+             {
+              "type": "null"
+             }
+            ]
+           },
+           "upper_closed": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "status",
+           "lower",
+           "upper",
+           "lower_closed",
+           "upper_closed"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "status": {
+            "const": "finite_set"
+           },
+           "values": {
+            "items": {
+             "maximum": 1000000000000.0,
+             "minimum": -1000000000000.0,
+             "type": "number"
+            },
+            "maxItems": 64,
+            "minItems": 2,
+            "type": "array",
+            "uniqueItems": true
+           }
+          },
+          "required": [
+           "status",
+           "values"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "status": {
+            "const": "joint_set"
+           },
+           "values": {
+            "items": {
+             "items": {
+              "maximum": 1000000000000.0,
+              "minimum": -1000000000000.0,
+              "type": "number"
+             },
+             "maxItems": 8,
+             "minItems": 2,
+             "type": "array"
+            },
+            "maxItems": 64,
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+           }
+          },
+          "required": [
+           "status",
+           "values"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "statement": {
+            "maxLength": 24000,
+            "minLength": 1,
+            "type": "string"
+           },
+           "status": {
+            "const": "analytical"
+           }
+          },
+          "required": [
+           "status",
+           "statement"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "status": {
+            "const": "no_model"
+           }
+          },
+          "required": [
+           "status"
+          ],
+          "type": "object"
+         },
+         {
+          "additionalProperties": false,
+          "properties": {
+           "status": {
+            "const": "unknown"
+           }
+          },
+          "required": [
+           "status"
+          ],
+          "type": "object"
+         }
+        ]
+       }
+      },
+      "required": [
+       "reasoning",
+       "target",
+       "revision"
+      ],
+      "type": "object"
+     },
+     "retrieval_available": false,
+     "round": 1
+    },
+    "role": "controlled_evidence_revision",
+    "statement": "Characterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.",
+    "target_id": "v5-f02-v58defddef71",
+    "topic": "Thermal populations"
+   }
+  },
+  "marathon_state": {},
+  "prior_authored_records": [
+   {
+    "path": "agentic/runs/public_tasks/f02-v58defddef71-r0-abducer_retained_v5/round-000/bootstrap/authorship/target-charter/result.json",
+    "record_digest": "sha256:21045aa2ffae1026674daec621dc80537b086d4b6ce910482353e833b47833a6",
+    "value": {
+     "conceptual_genealogy": {
+      "hidden_assumptions": [
+       "The ledger’s exact ensemble moments refer to the same preparation, so a mixture uses the same population weights for every moment.",
+       "Interchanging the two population labels and complementing the weight represents the same physical mixture.",
+       "No additional physical or statistical assumptions are needed to pose the problem within the admitted class."
+      ],
+      "historical_or_logical_formation": [
+       "The specified Gaussian momentum law makes 2E/Θ a chi-square variable with three degrees of freedom. Conditional energy moments therefore reduce to known multiples of powers of temperature.",
+       "Averaging the conditional moments over the populations turns the first two measured energy moments into constraints on the first two moments of the population temperature. The fixed target depends on its third moment.",
+       "Round 0 supplies two active exact observations, m01 and m02. There is no preceding public ledger or solver answer."
+      ],
+      "inherited_concepts": [
+       "Three-dimensional Gaussian momentum and quadratic kinetic energy for a unit-mass particle.",
+       "A single positive temperature or a mixture of two positive temperatures with strictly interior weights.",
+       "Exact moment constraints, observational equivalence, and identification within an admitted physical class."
+      ],
+      "protected_successes": [
+       "The single-temperature model imposes ⟨E²⟩ = (5/3)⟨E⟩², giving a direct consistency check from m01 and m02.",
+       "The temperature and weight restrictions determine which limiting configurations count as attained endpoints."
+      ],
+      "rejected_or_retired_ancestors": [
+       "No observation has been withdrawn or replaced in round 0."
+      ]
+     },
+     "discovery_charter": {
+      "bottleneck_diagnosis": "not_conceptual",
+      "bottleneck_evidence": "The specified Gaussian law and the single- or two-population class reduce the task to a finite-dimensional moment problem. The two exact observations fix the mean and variance of the population temperature. The remaining work is to characterize the feasible parameters and prove the exact image under the third-moment map.",
+      "conceptual_opacity": "The distinction to track is whether the evidence identifies the model class, the individual mixture parameters, or the target value. Each is a separate consequence of the same moment constraints.",
+      "desired_understanding": "Characterize every compatible preparation up to interchange of population labels. Determine the complete supported set of ⟨E³⟩, proving attainability for every included value and exclusion for every omitted value, with explicit treatment of endpoints. State what the evidence identifies about the target and about the preparation.",
+      "essential_question": "Within the admitted thermal class, which preparations satisfy m01 (⟨E⟩ = 3) and m02 (⟨E²⟩ = 75/4), and exactly which values of ⟨E³⟩ do they support?",
+      "incumbent_framework": "The admitted framework is the specified unit-mass classical gas with one thermal population or a mixture of two thermal populations. The round-0 ledger supplies two exact energy moments for the common preparation.",
+      "non_claim_boundary": "Scope every inference to the admitted physical class and the active round-0 ledger. Historical claims and empirical generalizations lie outside this charter.",
+      "relevance_horizon": "Use m01 and m02 for the initial derivation. In any later round, use the latest ledger and account for replacements, withdrawals, and dependent updates when explaining which conclusions change or survive.",
+      "target_commitments": [
+       "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+       "Fixed target: $\\langle E^3\\rangle$",
+       "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+       "The last observation envelope is current. Earlier ledgers are history, not jointly accepted constraints. Respect source withdrawals, replacements and dependent updates."
+      ]
+     },
+     "explicit_unknowns": [
+      "Which temperatures and weights are compatible with the two observations, up to interchange of labels?",
+      "What is the exact supported set of ⟨E³⟩, and which bounds are attained under strict temperature and weight constraints?",
+      "Which features of the physical preparation are identifiable from m01 and m02 alone?"
+     ],
+     "root_tensions": []
+    }
+   },
+   {
+    "path": "agentic/runs/public_tasks/f02-v58defddef71-r0-abducer_retained_v5/round-001/bootstrap/authorship/target-charter/result.json",
+    "record_digest": "sha256:6c60def9248297f7b4dec28bebc810cece6d49be2d34b0184851bf7dc4330ea6",
+    "value": {
+     "conceptual_genealogy": {
+      "hidden_assumptions": [
+       "The common-preparation commitment gives the same population weights for all energy moments.",
+       "Exchanging the two population labels and complementing the weight gives the same physical mixture.",
+       "The constraints come from the admitted model and the exact ledger values. No additional physical or statistical assumptions are needed to formulate the problem."
+      ],
+      "historical_or_logical_formation": [
+       "Conditional on the population temperature T, the specified Gaussian momentum law makes 2E/T chi-square with three degrees of freedom. The kth energy moment is therefore a known constant times the kth raw moment of T.",
+       "Round 0 used m01 and m02 to fix the mean and variance of T. Round 1 retains both observations and adds m03, which fixes the fourth raw moment of T while the third raw moment determines the target."
+      ],
+      "inherited_concepts": [
+       "Three-dimensional Gaussian momentum and quadratic kinetic energy for a unit-mass particle.",
+       "A single positive temperature or a two-population mixture with positive temperatures and strictly interior weights.",
+       "Exact moment constraints and identification up to interchange of population labels."
+      ],
+      "protected_successes": [
+       "The still-active m01 and m02 imply a temperature mean of 2 and variance of 1, excluding a single population and a mixture with coincident temperatures.",
+       "The ordered one-parameter family derived from m01 and m02 remains the complete domain on which to impose m03. The strict temperature and weight constraints still govern attainability."
+      ],
+      "rejected_or_retired_ancestors": [
+       "No observation was withdrawn or replaced. The round-0 interval (2625/16, +∞) describes the target under m01 and m02 alone. Its use as a complete current answer is superseded by the requirement to impose m03."
+      ]
+     },
+     "discovery_charter": {
+      "bottleneck_diagnosis": "not_conceptual",
+      "bottleneck_evidence": "The Gaussian law reduces the observations and target to raw moments of temperature. The first two observations leave one scalar mixture parameter. The remaining work is to impose the exact fourth-moment equation on its physical domain and determine the third-moment image of all admissible solutions.",
+      "conceptual_opacity": "Model-class identification, uniqueness of the temperatures and weights up to label interchange, and uniqueness of the third energy moment are distinct claims. Establish each from the current constraints.",
+      "desired_understanding": "Characterize every compatible preparation and derive the complete supported set of ⟨E³⟩. Prove attainability for every included value and exclusion for every omitted value, including any boundary cases. Explain what m03 changes and which conclusions still follow from m01 and m02.",
+      "essential_question": "Which preparations in the admitted thermal class satisfy ⟨E⟩ = 3, ⟨E²⟩ = 75/4, and ⟨E⁴⟩ = 38745/16, and exactly which values of ⟨E³⟩ do they support?",
+      "incumbent_framework": "The admitted unit-mass classical gas has one thermal population or a mixture of two thermal populations. The current round-1 ledger supplies three exact energy moments for a common preparation.",
+      "non_claim_boundary": "Scope the result to the admitted physical class and current exact observations. Treat the earlier solver response as a claim under the preceding ledger and use mathematical reasoning from the supplied evidence.",
+      "relevance_horizon": "Use m01, m02, and m03 from the round-1 ledger. Compare with round 0, when m01 and m02 were the only active observations. The addition of m03 can only restrict the previously compatible family and its target image.",
+      "target_commitments": [
+       "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+       "Fixed target: $\\langle E^3\\rangle$",
+       "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+       "The last observation envelope is current. Earlier ledgers are history, not jointly accepted constraints. Respect source withdrawals, replacements and dependent updates."
+      ]
+     },
+     "explicit_unknowns": [
+      "Which members of the ordered mixture family satisfy the exact fourth energy moment in m03?",
+      "What is the exact image of that compatible set under the third energy moment, and which values are attained?",
+      "Does the current ledger identify the target value and the preparation up to label interchange?"
+     ],
+     "root_tensions": []
+    }
+   }
+  ],
+  "prior_scientific_result": {
+   "activities": [
+    {
+     "action": {
+      "goal": "Test the proposed answer against the current public question and evidence.",
+      "investigation_ids": [],
+      "kind": "check"
+     },
+     "authored_record_digest": "sha256:9180850348cfade7838afd40d0b09521050f133a8e28dffde5208f3a65f1b4c9",
+     "binding": {
+      "draft_digest": "sha256:dd78caf5743b6f7eaf4da5d028aa3bb84a811f69005d00ff7f1ec956ebf42b88",
+      "evidence_version": "sha256:19734328fbaa74eef276b71679f170391e697ec34e748fbe09e91b0718da1de7",
+      "policy": "scientific_answer_check_v1",
+      "question_version": "sha256:060e961020e5a0a2e9302019fa9ff360b985dfc0025b60f4406d5e19040d0973",
+      "work_digest": "sha256:214d9ab410846a2f53bfd7279077ca09cb7ede2d321faf19ccc893a7bc6bbd2f"
+     },
+     "status": "completed",
+     "value": {
+      "limitations": [
+       "This mathematical assessment uses the admitted Gaussian thermal class and the exact round-1 observations for a common preparation. It requires no additional assumptions and provides no independent experimental verification."
+      ],
+      "outcome": "confirmed",
+      "result": "The draft correctly identifies the complete supported target set as the attained singleton {735/4}, with exactly one compatible preparation up to population-label interchange.\n\nConditional on the population temperature T, 2E/T has a chi-square distribution with three degrees of freedom. The first four conditional energy moments are 3T/2, 15T²/4, 105T³/8, and 945T⁴/16. Averaging with the common preparation weights, m01 and m02 give ⟨T⟩ = 2 and ⟨T²⟩ = 5, and m03 gives ⟨T⁴⟩ = 38745/945 = 41. The temperature variance is 1, which excludes both a single population and coincident temperatures in a two-population mixture.\n\nOrder the temperatures as a < b and let w be the weight at a. The mean lies strictly between them. Set d = 2 − a and h = b − 2. The mean fixes w = h/(d + h), and the variance becomes wd² + (1 − w)h² = dh = 1. Thus every preparation satisfying m01 and m02 has a = 2 − d, b = 2 + 1/d, and w = 1/(1 + d²) for 0 < d < 2. Conversely, each such d gives positive temperatures and interior weights, and substitution gives mean 2 and variance 1.\n\nFor X = T − 2 and s = h − d, the two possible values of X obey X² = sX + 1. Taking expectations after multiplying this identity by X and X² gives ⟨X³⟩ = s and ⟨X⁴⟩ = s² + 1. Therefore ⟨T⁴⟩ = 41 + 8s + s², so m03 requires s = 0 or s = −8. The function s = 1/d − d decreases continuously from +∞ to −3/2 on the physical domain. The finite boundary requires a = 0 and is excluded. The root −8 lies outside the domain image, and the root 0 occurs only at d = 1.\n\nAt d = 1 the temperatures are 1 and 3 with equal weights. Their first, second, and fourth raw temperature moments are 2, 5, and 41, which give energy moments 3, 75/4, and 38745/16, respectively. Their third raw temperature moment is 14, so the target is (105/8)·14 = 735/4 = 183.75. This substitution proves attainability. The exhaustive parameterization and root exclusion prove that every other target value is excluded. The ledger identifies the target value and also determines both temperatures and their weights up to label interchange.\n\nRound 1 adds m03 and retains m01 and m02, with no replacements, withdrawals, or dependent observations. The retained observations still exclude the single-temperature class and give the complete domain before imposing m03. On that domain the target is (105/8)(14 + 1/d − d), a continuous, strictly decreasing function with image (2625/16, +∞). The finite endpoint is excluded by strict temperature positivity, and each value in the earlier interval corresponds to exactly one ordered preparation. The added fourth moment selects d = 1, reducing the previously compatible continuum to a single ordered preparation and its attained target value."
+     }
+    }
+   ],
+   "answer_check": {
+    "check_record_digest": "sha256:9180850348cfade7838afd40d0b09521050f133a8e28dffde5208f3a65f1b4c9",
+    "draft_digest": "sha256:dd78caf5743b6f7eaf4da5d028aa3bb84a811f69005d00ff7f1ec956ebf42b88",
+    "evidence_version": "sha256:19734328fbaa74eef276b71679f170391e697ec34e748fbe09e91b0718da1de7",
+    "outcome": "confirmed",
+    "policy": "scientific_answer_check_v1",
+    "question_version": "sha256:060e961020e5a0a2e9302019fa9ff360b985dfc0025b60f4406d5e19040d0973",
+    "reassessment_record_digest": "sha256:5ccee3ca9d3deb8668453ae0a4374be4f664f34e1e744b14641c902d49b43eb1",
+    "scientific_truth_verified": false,
+    "status": "completed",
+    "work_digest": "sha256:214d9ab410846a2f53bfd7279077ca09cb7ede2d321faf19ccc893a7bc6bbd2f"
+   },
+   "answer_status": "supported",
+   "assessment": "Recomputing the temperature moments from the active ledger confirms the completed check. The fourth-moment equation has exactly one solution in the physical domain, and direct substitution verifies that it satisfies all three observations. The retained claims require no changes in status. There are no investigations to update or open.",
+   "next_action": {
+    "goal": "Return the unique compatible preparation and the complete attained target set.",
+    "investigation_ids": [],
+    "kind": "answer"
+   },
+   "response": {
+    "reasoning": "Let T be the temperature of the population from which a particle is drawn. Conditional on T, the three momentum components are independent centered Gaussians with variance T, so 2E/T has a chi-square distribution with three degrees of freedom. Its first four moments give conditional energy moments 3T/2, 15T²/4, 105T³/8, and 945T⁴/16. Averaging over the common preparation, m01 and m02 imply ⟨T⟩ = 2 and ⟨T²⟩ = 5, so Var(T) = 1. This excludes both a single population and a mixture with coincident temperatures. The observation m03 gives ⟨T⁴⟩ = 38745/945 = 41.\n\nOrder the temperatures as a < b and let w be the weight at a. Because both weights are positive, a < 2 < b. Set d = 2 − a and h = b − 2. The mean equation gives w = h/(d + h). Substituting into the variance gives wd² + (1 − w)h² = dh = 1. Thus a = 2 − d, b = 2 + 1/d, and w = 1/(1 + d²), with exactly 0 < d < 2. Conversely, each d in this interval gives positive temperatures and strictly interior weights and satisfies both the mean and variance equations, hence m01 and m02.\n\nWrite X = T − 2 and s = h − d = 1/d − d. At either possible value of X, the identity (X + d)(X − h) = 0 gives X² = sX + 1. Multiplying by X and X² and taking expectations gives ⟨X³⟩ = s and ⟨X⁴⟩ = s² + 1, using ⟨X⟩ = 0 and ⟨X²⟩ = 1. Expanding (2 + X)⁴ then gives ⟨T⁴⟩ = 41 + 8s + s². Therefore m03 requires s(s + 8) = 0. On 0 < d < 2, the function s = 1/d − d decreases continuously from +∞ to the excluded limit −3/2, which would require a = 0. The root −8 is outside this domain image. The root 0 gives exactly d = 1.\n\nThe resulting preparation has temperatures 1 and 3 with equal weights. Its first, second, and fourth raw temperature moments are 2, 5, and 41, verifying all three observations through the Gaussian moment factors. Its third raw temperature moment is (1³ + 3³)/2 = 14, so ⟨E³⟩ = (105/8) × 14 = 735/4. This mixture attains the target, and the exhaustive parameterization and root exclusion rule out every other value. The target is thus identified as an attained singleton. The preparation is also identified, up to interchange of the population labels. The derivation uses the stated physical class, common preparation, and exact ledger equalities, with no additional assumptions.",
+    "revision": "Round 1 adds m03 and retains m01 and m02. The update consists solely of that addition. The retained observations still force temperature variance 1 and yield the same ordered one-parameter family before m03 is imposed. On that family, ⟨T³⟩ = 14 + s, so ⟨E³⟩ = (105/8)(14 + 1/d − d) is continuous and strictly decreasing. Its exact image under the preceding ledger was (2625/16, +∞), with the finite endpoint excluded by positive temperature and each value in the interval corresponding to one ordered preparation. The added fourth moment selects d = 1, reducing the continuum of preparations to a single mixture up to label interchange and the target interval to {735/4}.",
+    "target": {
+     "status": "point",
+     "value": 183.75
+    }
+   },
+   "response_delivery": {
+    "content_policy": "Original scientific content retained; no model presentation or repair.",
+    "format_issues": [],
+    "original_schema_valid": true,
+    "policy": "scientific_response_v1",
+    "scientific_truth_verified": false
+   },
+   "response_schema": {
+    "additionalProperties": true,
+    "properties": {
+     "reasoning": {
+      "type": "string"
+     },
+     "revision": {
+      "type": "string"
+     },
+     "target": {
+      "oneOf": [
+       {
+        "additionalProperties": true,
+        "properties": {
+         "status": {
+          "const": "point"
+         },
+         "value": {
+          "type": "number"
+         }
+        },
+        "required": [
+         "status",
+         "value"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "lower": {
+          "anyOf": [
+           {
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "lower_closed": {
+          "type": "boolean"
+         },
+         "status": {
+          "const": "range"
+         },
+         "upper": {
+          "anyOf": [
+           {
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "upper_closed": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "status",
+         "lower",
+         "upper",
+         "lower_closed",
+         "upper_closed"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "status": {
+          "const": "finite_set"
+         },
+         "values": {
+          "items": {
+           "type": "number"
+          },
+          "type": "array"
+         }
+        },
+        "required": [
+         "status",
+         "values"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "status": {
+          "const": "joint_set"
+         },
+         "values": {
+          "items": {
+           "items": {
+            "type": "number"
+           },
+           "type": "array"
+          },
+          "type": "array"
+         }
+        },
+        "required": [
+         "status",
+         "values"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "statement": {
+          "type": "string"
+         },
+         "status": {
+          "const": "analytical"
+         }
+        },
+        "required": [
+         "status",
+         "statement"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "status": {
+          "const": "no_model"
+         }
+        },
+        "required": [
+         "status"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": true,
+        "properties": {
+         "status": {
+          "const": "unknown"
+         }
+        },
+        "required": [
+         "status"
+        ],
+        "type": "object"
+       }
+      ]
+     }
+    },
+    "required": [
+     "reasoning",
+     "target",
+     "revision"
+    ],
+    "type": "object"
+   },
+   "route": "ordinary",
+   "scientific_truth_verified": false,
+   "sources": null,
+   "stop_reason": "answer",
+   "work": {
+    "claims": [
+     {
+      "bound_support_sets": [],
+      "id": "thermal-compatible-family",
+      "kind": "compatibility",
+      "reason": "The family still gives a necessary restriction, now recorded explicitly under m01 and m02 alone. Its use as the complete family is superseded because m03 selects d = 1.",
+      "statement": "Every compatible preparation is a two-temperature mixture with ordered temperatures 2 − d and 2 + 1/d and lower-temperature weight 1/(1 + d²), for 0 < d < 2.",
+      "status": "superseded",
+      "support_sets": []
+     },
+     {
+      "bound_support_sets": [],
+      "id": "thermal-third-moment-range",
+      "kind": "target",
+      "reason": "The interval was exact under m01 and m02 alone. The added m03 reduces the current target set to the attained singleton {735/4}.",
+      "statement": "The supported set of ⟨E³⟩ is (2625/16, +∞).",
+      "status": "superseded",
+      "support_sets": []
+     },
+     {
+      "bound_support_sets": [],
+      "id": "thermal-identification",
+      "kind": "uniqueness",
+      "reason": "Positive variance still identifies the two-distinct-temperature class, and the target map remains injective on the family under m01 and m02 alone. The continuum assertion is superseded because m03 gives one preparation up to label interchange and one target value.",
+      "statement": "The observations identify the two-distinct-temperature model class. The preparation and target value each vary over a continuum, and the target value maps one-to-one to the ordered preparation.",
+      "status": "superseded",
+      "support_sets": []
+     },
+     {
+      "bound_support_sets": [
+       {
+        "argument": "Gaussian moment conversion gives mean 2 and variance 1. The mean equation for offsets −d and h fixes w = h/(d + h), and the variance fixes dh = 1. Temperature positivity gives 0 < d < 2. Every such d gives positive temperatures and strictly interior weights and satisfies both equations.",
+        "evidence": {
+         "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+         "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+        }
+       }
+      ],
+      "id": "thermal-first-two-moment-domain",
+      "kind": "compatibility",
+      "reason": "The retained observations still give the exact domain for imposing m03.",
+      "statement": "Under m01 and m02 alone, the compatible ordered preparations have temperatures 2 − d and 2 + 1/d, with lower-temperature weight 1/(1 + d²) and 0 < d < 2.",
+      "status": "supported",
+      "support_sets": [
+       {
+        "argument": "Gaussian moment conversion gives mean 2 and variance 1. The mean equation for offsets −d and h fixes w = h/(d + h), and the variance fixes dh = 1. Temperature positivity gives 0 < d < 2. Every such d gives positive temperatures and strictly interior weights and satisfies both equations.",
+        "evidence_ids": [
+         "m01",
+         "m02"
+        ]
+       }
+      ]
+     },
+     {
+      "bound_support_sets": [
+       {
+        "argument": "The first two moments give the ordered mixture domain 0 < d < 2, so s = 1/d − d lies in (−3/2, +∞). The fourth temperature moment equals 41 + 8s + s² and m03 fixes it at 41. Of the roots 0 and −8, only 0 lies in the physical image, giving d = 1. Equal weights at temperatures 1 and 3 give the required temperature moments 2, 5, and 41.",
+        "evidence": {
+         "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+         "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+         "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+        }
+       }
+      ],
+      "id": "thermal-current-preparation",
+      "kind": "uniqueness",
+      "reason": "The fourth-moment equation has exactly one physically admissible solution, and its mixture satisfies all active observations.",
+      "statement": "The current ledger identifies the mixture of temperatures 1 and 3 with equal weights, up to label interchange.",
+      "status": "supported",
+      "support_sets": [
+       {
+        "argument": "The first two moments give the ordered mixture domain 0 < d < 2, so s = 1/d − d lies in (−3/2, +∞). The fourth temperature moment equals 41 + 8s + s² and m03 fixes it at 41. Of the roots 0 and −8, only 0 lies in the physical image, giving d = 1. Equal weights at temperatures 1 and 3 give the required temperature moments 2, 5, and 41.",
+        "evidence_ids": [
+         "m01",
+         "m02",
+         "m03"
+        ]
+       }
+      ]
+     },
+     {
+      "bound_support_sets": [
+       {
+        "argument": "The first two moments require 0 < d < 2 and s = 1/d − d > −3/2. The fourth moment requires s(s + 8) = 0 and therefore s = 0 and d = 1. The resulting compatible equal-weight mixture of temperatures 1 and 3 has third raw temperature moment 14, which gives 735/4 by multiplication by 105/8.",
+        "evidence": {
+         "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+         "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+         "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+        }
+       }
+      ],
+      "id": "thermal-current-third-moment",
+      "kind": "target",
+      "reason": "The full compatible set yields exactly one attained third energy moment.",
+      "statement": "The supported set of ⟨E³⟩ is {735/4}.",
+      "status": "supported",
+      "support_sets": [
+       {
+        "argument": "The first two moments require 0 < d < 2 and s = 1/d − d > −3/2. The fourth moment requires s(s + 8) = 0 and therefore s = 0 and d = 1. The resulting compatible equal-weight mixture of temperatures 1 and 3 has third raw temperature moment 14, which gives 735/4 by multiplication by 105/8.",
+        "evidence_ids": [
+         "m01",
+         "m02",
+         "m03"
+        ]
+       }
+      ]
+     }
+    ],
+    "events": [],
+    "evidence": {
+     "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+     "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+     "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+    },
+    "evidence_update": {
+     "changed_ids": [
+      "m03"
+     ],
+     "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+     "lost_all_support": []
+    },
+    "evidence_version": "sha256:19734328fbaa74eef276b71679f170391e697ec34e748fbe09e91b0718da1de7",
+    "investigations": [],
+    "question_version": "sha256:060e961020e5a0a2e9302019fa9ff360b985dfc0025b60f4406d5e19040d0973",
+    "revision": 4,
+    "scientific_truth_verified": false
+   }
+  },
+  "scientific_work": {
+   "claims": [
+    {
+     "bound_support_sets": [],
+     "id": "thermal-compatible-family",
+     "kind": "compatibility",
+     "reason": "The family still gives a necessary restriction, now recorded explicitly under m01 and m02 alone. Its use as the complete family is superseded because m03 selects d = 1.",
+     "statement": "Every compatible preparation is a two-temperature mixture with ordered temperatures 2 − d and 2 + 1/d and lower-temperature weight 1/(1 + d²), for 0 < d < 2.",
+     "status": "superseded",
+     "support_sets": []
+    },
+    {
+     "bound_support_sets": [],
+     "id": "thermal-third-moment-range",
+     "kind": "target",
+     "reason": "The interval was exact under m01 and m02 alone. The added m03 reduces the current target set to the attained singleton {735/4}.",
+     "statement": "The supported set of ⟨E³⟩ is (2625/16, +∞).",
+     "status": "superseded",
+     "support_sets": []
+    },
+    {
+     "bound_support_sets": [],
+     "id": "thermal-identification",
+     "kind": "uniqueness",
+     "reason": "Positive variance still identifies the two-distinct-temperature class, and the target map remains injective on the family under m01 and m02 alone. The continuum assertion is superseded because m03 gives one preparation up to label interchange and one target value.",
+     "statement": "The observations identify the two-distinct-temperature model class. The preparation and target value each vary over a continuum, and the target value maps one-to-one to the ordered preparation.",
+     "status": "superseded",
+     "support_sets": []
+    },
+    {
+     "bound_support_sets": [
+      {
+       "argument": "Gaussian moment conversion gives mean 2 and variance 1. The mean equation for offsets −d and h fixes w = h/(d + h), and the variance fixes dh = 1. Temperature positivity gives 0 < d < 2. Every such d gives positive temperatures and strictly interior weights and satisfies both equations.",
+       "evidence": {
+        "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+        "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+       }
+      }
+     ],
+     "id": "thermal-first-two-moment-domain",
+     "kind": "compatibility",
+     "reason": "The retained observations still give the exact domain for imposing m03.",
+     "statement": "Under m01 and m02 alone, the compatible ordered preparations have temperatures 2 − d and 2 + 1/d, with lower-temperature weight 1/(1 + d²) and 0 < d < 2.",
+     "status": "supported",
+     "support_sets": [
+      {
+       "argument": "Gaussian moment conversion gives mean 2 and variance 1. The mean equation for offsets −d and h fixes w = h/(d + h), and the variance fixes dh = 1. Temperature positivity gives 0 < d < 2. Every such d gives positive temperatures and strictly interior weights and satisfies both equations.",
+       "evidence_ids": [
+        "m01",
+        "m02"
+       ]
+      }
+     ]
+    },
+    {
+     "bound_support_sets": [
+      {
+       "argument": "The first two moments give the ordered mixture domain 0 < d < 2, so s = 1/d − d lies in (−3/2, +∞). The fourth temperature moment equals 41 + 8s + s² and m03 fixes it at 41. Of the roots 0 and −8, only 0 lies in the physical image, giving d = 1. Equal weights at temperatures 1 and 3 give the required temperature moments 2, 5, and 41.",
+       "evidence": {
+        "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+        "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+        "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+       }
+      }
+     ],
+     "id": "thermal-current-preparation",
+     "kind": "uniqueness",
+     "reason": "The fourth-moment equation has exactly one physically admissible solution, and its mixture satisfies all active observations.",
+     "statement": "The current ledger identifies the mixture of temperatures 1 and 3 with equal weights, up to label interchange.",
+     "status": "supported",
+     "support_sets": [
+      {
+       "argument": "The first two moments give the ordered mixture domain 0 < d < 2, so s = 1/d − d lies in (−3/2, +∞). The fourth temperature moment equals 41 + 8s + s² and m03 fixes it at 41. Of the roots 0 and −8, only 0 lies in the physical image, giving d = 1. Equal weights at temperatures 1 and 3 give the required temperature moments 2, 5, and 41.",
+       "evidence_ids": [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      }
+     ]
+    },
+    {
+     "bound_support_sets": [
+      {
+       "argument": "The first two moments require 0 < d < 2 and s = 1/d − d > −3/2. The fourth moment requires s(s + 8) = 0 and therefore s = 0 and d = 1. The resulting compatible equal-weight mixture of temperatures 1 and 3 has third raw temperature moment 14, which gives 735/4 by multiplication by 105/8.",
+       "evidence": {
+        "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+        "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+        "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+       }
+      }
+     ],
+     "id": "thermal-current-third-moment",
+     "kind": "target",
+     "reason": "The full compatible set yields exactly one attained third energy moment.",
+     "statement": "The supported set of ⟨E³⟩ is {735/4}.",
+     "status": "supported",
+     "support_sets": [
+      {
+       "argument": "The first two moments require 0 < d < 2 and s = 1/d − d > −3/2. The fourth moment requires s(s + 8) = 0 and therefore s = 0 and d = 1. The resulting compatible equal-weight mixture of temperatures 1 and 3 has third raw temperature moment 14, which gives 735/4 by multiplication by 105/8.",
+       "evidence_ids": [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      }
+     ]
+    }
+   ],
+   "events": [],
+   "evidence": {
+    "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+    "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+    "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+   },
+   "evidence_update": {
+    "changed_ids": [
+     "m03"
+    ],
+    "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+    "lost_all_support": []
+   },
+   "evidence_version": "sha256:19734328fbaa74eef276b71679f170391e697ec34e748fbe09e91b0718da1de7",
+   "investigations": [],
+   "question_version": "sha256:060e961020e5a0a2e9302019fa9ff360b985dfc0025b60f4406d5e19040d0973",
+   "revision": 4,
+   "scientific_truth_verified": false
+  }
+ },
+ "reasoning_effort": "low",
+ "response_delivery": "scientific_response_v1"
+}

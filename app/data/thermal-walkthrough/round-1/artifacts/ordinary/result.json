@@ -1,0 +1,510 @@
+{
+ "activities": [
+  {
+   "action": {
+    "goal": "Use the two-point recurrence for X = T − 2 to derive the fourth temperature moment on the family. Solve its equality to 41 over 0 < a < 2, then evaluate the third energy moment and list the ordered temperatures and weights for every admissible root.",
+    "investigation_ids": [
+     "i01"
+    ],
+    "kind": "derive"
+   },
+   "authored_record_digest": "sha256:290ed83caf52feb2f518a3897c8a6f0082e672c09f4c37d4d1dbfb0665ab07ba",
+   "value": {
+    "limitations": [
+     "The conclusion is a mathematical deduction within the admitted population class under the three exact synthetic observations."
+    ],
+    "result": "The only compatible preparation, up to component exchange, is an equal-weight mixture at temperatures 1 and 3. The complete supported set of ⟨E³⟩ is the attained singleton {735/4}.\n\nConditional on temperature T, 2E/T has a chi-square distribution with three degrees of freedom. Its first four raw moments give energy-to-temperature moment factors 3/2, 15/4, 105/8, and 945/16, respectively. Thus m01 and m02 give 𝔼[T] = 2 and 𝔼[T²] = 5, so Var(T) = 1. This excludes both a single population and a pair with equal temperatures. Observation m03 gives 𝔼[T⁴] = 41.\n\nWith positive weights and mean 2, the ordered temperatures must be 2 − a and 2 + b for a,b > 0. The mean fixes the respective weights to b/(a+b) and a/(a+b). The resulting variance is ab, so b = 1/a. Strict positivity of the colder temperature gives exactly 0 < a < 2. Conversely, every a in that interval yields finite positive temperatures, weights strictly between zero and one, and the required mean and variance.\n\nSet X = T − 2 and d = b − a = 1/a − a. The two possible values −a and b satisfy X² = dX + 1 because ab = 1. Multiplying this identity by X and X² and taking expectations gives 𝔼[X³] = d and 𝔼[X⁴] = d² + 1, using 𝔼[X] = 0 and 𝔼[X²] = 1. Expanding (2+X)⁴ yields 𝔼[T⁴] = 41 + 8d + d². Therefore m03 is equivalent to d(d+8) = 0. On 0 < a < 2, d decreases continuously from +∞ to the excluded limit −3/2. The root d = −8 is outside this domain. The root d = 0 gives a = b = 1, with weight 1/2 at each of the temperatures 1 and 3. This mixture satisfies all three equalities. Expanding (2+X)³ gives 𝔼[T³] = 14 + d = 14, hence ⟨E³⟩ = (105/8)·14 = 735/4. The singleton is attained, and its unique compatible preparation is identified up to component exchange. No further assumptions are needed.\n\nThe addition of m03 reduces the earlier supported interval (2625/16, +∞) to this singleton and resolves both earlier nonuniqueness conclusions. The variance, the exclusion of constant temperature, and the necessary one-parameter family still follow from m01 and m02. The earlier conditional identification also survives because ⟨E³⟩ = (105/8)(14 + 1/a − a) is strictly decreasing on that family, so each attained target value determines one ordered mixture."
+   }
+  }
+ ],
+ "answer_status": "supported",
+ "assessment": "The round-1 ledger uniquely determines ⟨E³⟩ = 735/4 and, separately, uniquely determines the preparation up to component exchange. The value is attained by the equal-weight mixture at temperatures 1 and 3. Investigation i01 is resolved by the exhaustive solution of the fourth-moment equality on the physical domain.",
+ "next_action": {
+  "goal": "Report the unique compatible preparation, the attained target value, and the effect of m03 on the round-0 conclusions.",
+  "investigation_ids": [],
+  "kind": "answer"
+ },
+ "response": {
+  "reasoning": "Let T be the temperature of the population from which a particle is drawn. Conditional on T, the supplied momentum density gives three independent centered Gaussian coordinates with variance T, so 2E/T has a chi-square distribution with three degrees of freedom. Its first four raw moments are 3, 15, 105, and 945. Scaling and averaging over T gives the corresponding energy-to-temperature moment factors 3/2, 15/4, 105/8, and 945/16.\n\nThe exact observations m01 and m02 give 𝔼[T] = 2 and 𝔼[T²] = 5, hence Var(T) = 1. This excludes a single population and a mixture with equal temperatures, since both have zero temperature variance. With positive weights, the two distinct temperatures must straddle the mean. Write them in increasing order as 2 − a and 2 + b, with a,b > 0. The mean fixes their respective weights at b/(a+b) and a/(a+b). Their variance is ab, so b = 1/a. Strict positivity of the colder temperature gives 0 < a < 2. Conversely, every a in this interval gives positive finite temperatures and weights 1/(1+a²) and a²/(1+a²) that satisfy m01 and m02.\n\nObservation m03 gives 𝔼[T⁴] = (38745/16)/(945/16) = 41. Set X = T − 2 and d = 1/a − a. The two values −a and b satisfy X² = dX + 1 because ab = 1. Multiplying by X and X² and averaging, using 𝔼[X] = 0 and 𝔼[X²] = 1, gives 𝔼[X³] = d and 𝔼[X⁴] = d² + 1. Expanding (2+X)⁴ gives 𝔼[T⁴] = 41 + 8d + d². Thus m03 requires d(d+8) = 0. On 0 < a < 2, d decreases continuously from +∞ to the excluded limit −3/2. The root d = −8 is outside this range. The root d = 0 gives a = b = 1. The ordered temperatures are therefore (1, 3) with respective weights (1/2, 1/2). This mixture has first, second, and fourth temperature moments 2, 5, and 41, so it satisfies all three observations. The exhaustive root check establishes that the preparation is unique up to component exchange.\n\nFor this mixture, 𝔼[T³] = (1³ + 3³)/2 = 14, giving ⟨E³⟩ = (105/8)·14 = 735/4. The complete supported target set is the attained singleton {735/4}. These deductions use only the admitted population class and the three exact synthetic observations for the same preparation.",
+  "revision": "The retained observations m01 and m02 still imply temperature variance 1, exclude constant-temperature preparations, and give the same one-parameter family when considered alone. On that family, ⟨E³⟩ = (105/8)(14 + 1/a − a) is strictly decreasing and continuous for 0 < a < 2. Its range under those two observations is (2625/16, +∞), with the lower endpoint excluded by the strict positivity of the colder temperature. Adding m03 restricts the family to a = 1 and reduces the supported target set to {735/4}. The earlier nonuniqueness conclusions for the target and the preparation are both superseded. The earlier conditional identification result survives because strict monotonicity makes each attained third energy moment identify one ordered mixture on the two-observation family and on its restriction by m03.",
+  "target": {
+   "status": "point",
+   "value": 183.75
+  }
+ },
+ "response_schema": {
+  "additionalProperties": false,
+  "properties": {
+   "reasoning": {
+    "maxLength": 24000,
+    "minLength": 1,
+    "type": "string"
+   },
+   "revision": {
+    "maxLength": 12000,
+    "minLength": 1,
+    "type": "string"
+   },
+   "target": {
+    "oneOf": [
+     {
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "const": "point"
+       },
+       "value": {
+        "maximum": 1000000000000.0,
+        "minimum": -1000000000000.0,
+        "type": "number"
+       }
+      },
+      "required": [
+       "status",
+       "value"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "lower": {
+        "anyOf": [
+         {
+          "maximum": 1000000000000.0,
+          "minimum": -1000000000000.0,
+          "type": "number"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "lower_closed": {
+        "type": "boolean"
+       },
+       "status": {
+        "const": "range"
+       },
+       "upper": {
+        "anyOf": [
+         {
+          "maximum": 1000000000000.0,
+          "minimum": -1000000000000.0,
+          "type": "number"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "upper_closed": {
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "status",
+       "lower",
+       "upper",
+       "lower_closed",
+       "upper_closed"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "const": "finite_set"
+       },
+       "values": {
+        "items": {
+         "maximum": 1000000000000.0,
+         "minimum": -1000000000000.0,
+         "type": "number"
+        },
+        "maxItems": 64,
+        "minItems": 2,
+        "type": "array",
+        "uniqueItems": true
+       }
+      },
+      "required": [
+       "status",
+       "values"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "const": "joint_set"
+       },
+       "values": {
+        "items": {
+         "items": {
+          "maximum": 1000000000000.0,
+          "minimum": -1000000000000.0,
+          "type": "number"
+         },
+         "maxItems": 8,
+         "minItems": 2,
+         "type": "array"
+        },
+        "maxItems": 64,
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+       }
+      },
+      "required": [
+       "status",
+       "values"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "statement": {
+        "maxLength": 24000,
+        "minLength": 1,
+        "type": "string"
+       },
+       "status": {
+        "const": "analytical"
+       }
+      },
+      "required": [
+       "status",
+       "statement"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "const": "no_model"
+       }
+      },
+      "required": [
+       "status"
+      ],
+      "type": "object"
+     },
+     {
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "const": "unknown"
+       }
+      },
+      "required": [
+       "status"
+      ],
+      "type": "object"
+     }
+    ]
+   }
+  },
+  "required": [
+   "reasoning",
+   "target",
+   "revision"
+  ],
+  "type": "object"
+ },
+ "route": "ordinary",
+ "scientific_truth_verified": false,
+ "sources": null,
+ "stop_reason": "answer",
+ "work": {
+  "claims": [
+   {
+    "bound_support_sets": [
+     {
+      "argument": "Given T, 2E/T is chi-square with three degrees of freedom and first three raw moments 3, 15, and 105. Rescale and average over T.",
+      "evidence": {}
+     }
+    ],
+    "id": "c01",
+    "kind": "proof",
+    "reason": "The identities follow from the supplied Gaussian density and conditional expectation.",
+    "statement": "The first three unconditional energy moments equal the corresponding temperature moments multiplied by 3/2, 15/4, and 105/8, respectively.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "Given T, 2E/T is chi-square with three degrees of freedom and first three raw moments 3, 15, and 105. Rescale and average over T.",
+      "evidence_ids": []
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The Gaussian moment identities convert m01 and m02 into temperature moments 2 and 5 and hence variance 1.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c02",
+    "kind": "compatibility",
+    "reason": "Both constant-temperature cases have zero temperature variance.",
+    "statement": "A single population and a pair with equal temperatures are incompatible with the active observations.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The Gaussian moment identities convert m01 and m02 into temperature moments 2 and 5 and hence variance 1.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c03",
+    "kind": "compatibility",
+    "reason": "The statement exhausted the round-0 ledger. Claim c06 preserves its two-observation scope, and c10 gives the preparations for the current ledger.",
+    "statement": "Up to component exchange, the compatible preparations have temperatures 2 − a and 2 + 1/a with respective weights 1/(1+a²) and a²/(1+a²), for exactly 0 < a < 2.",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c04",
+    "kind": "target",
+    "reason": "The interval was the complete set under the round-0 ledger. Claim c08 records the surviving inclusion, and c11 gives the complete current set.",
+    "statement": "The complete supported set of ⟨E³⟩ is (2625/16, +∞).",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c05",
+    "kind": "uniqueness",
+    "reason": "Adding m03 resolves both earlier nonuniqueness conclusions. Claim c09 preserves the conditional identification result.",
+    "statement": "The active observations determine neither a unique preparation nor a unique ⟨E³⟩. An exact target value in the supported set would determine one compatible preparation up to exchange.",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The mean 2 forces the temperatures to straddle 2 and determines the weights. Variance 1 gives ab = 1, and strict positivity gives 0 < a < 2. The resulting mixtures all have the prescribed mean and variance.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c06",
+    "kind": "compatibility",
+    "reason": "The parameter interval is necessary and sufficient for the two retained observations.",
+    "statement": "The preparations satisfying m01 and m02 are exactly the ordered mixtures with temperatures 2 − a and 2 + 1/a and respective weights 1/(1+a²) and a²/(1+a²), for 0 < a < 2, up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The mean 2 forces the temperatures to straddle 2 and determines the weights. Variance 1 gives ab = 1, and strict positivity gives 0 < a < 2. The resulting mixtures all have the prescribed mean and variance.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The fourth conditional raw moment of 2E/T is 945, so on the family satisfying the first two observations, m03 is equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+      "evidence": {
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c07",
+    "kind": "compatibility",
+    "reason": "The fourth Gaussian energy-moment identity gives the additional exact criterion.",
+    "statement": "A member of the family satisfying m01 and m02 is compatible with all three active observations if and only if 𝔼[T⁴] = 41.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The fourth conditional raw moment of 2E/T is 945, so on the family satisfying the first two observations, m03 is equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+      "evidence_ids": [
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "On the family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) decreases continuously from +∞ to the excluded limit 2625/16 as a runs over (0,2).",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c08",
+    "kind": "target",
+    "reason": "Every preparation compatible with the current ledger satisfies m01 and m02.",
+    "statement": "The current supported set of ⟨E³⟩ is contained in (2625/16, +∞).",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "On the family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) decreases continuously from +∞ to the excluded limit 2625/16 as a runs over (0,2).",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained third energy moment fixes a, which fixes the ordered temperatures and their weights.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c09",
+    "kind": "uniqueness",
+    "reason": "The injectivity established on the two-observation family holds on every subset of that family.",
+    "statement": "Each exact third energy moment attained under the current ledger identifies exactly one compatible preparation up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained third energy moment fixes a, which fixes the ordered temperatures and their weights.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "On the family fixed by m01 and m02, X = T − 2 satisfies X² = dX + 1 with d = 1/a − a. The recurrence gives 𝔼[T⁴] = 41 + 8d + d². Observation m03 requires d = 0 or d = −8. The physical domain gives d > −3/2, leaving d = 0 and a = b = 1. The resulting mixture has first, second, and fourth temperature moments 2, 5, and 41.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c10",
+    "kind": "compatibility",
+    "reason": "Solving the fourth-moment equality on the full admissible parameter interval yields one mixture, which satisfies all three observations.",
+    "statement": "The complete set of compatible ordered preparations consists of temperatures (1, 3) with respective weights (1/2, 1/2).",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "On the family fixed by m01 and m02, X = T − 2 satisfies X² = dX + 1 with d = 1/a − a. The recurrence gives 𝔼[T⁴] = 41 + 8d + d². Observation m03 requires d = 0 or d = −8. The physical domain gives d > −3/2, leaving d = 0 and a = b = 1. The resulting mixture has first, second, and fourth temperature moments 2, 5, and 41.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The three observations admit only the equal-weight mixture at 1 and 3. Its third temperature moment is 14, so the Gaussian factor 105/8 gives third energy moment 735/4.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c11",
+    "kind": "target",
+    "reason": "The exhaustive compatible set yields a single attained value of the fixed target.",
+    "statement": "The complete supported set of ⟨E³⟩ is the attained singleton {735/4}.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The three observations admit only the equal-weight mixture at 1 and 3. Its third temperature moment is 14, so the Gaussian factor 105/8 gives third energy moment 735/4.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The only admissible root of the fourth-moment equation on the family fixed by m01 and m02 is d = 0. It fixes a = b = 1, and the mean fixes both weights to 1/2.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c12",
+    "kind": "uniqueness",
+    "reason": "Ordering removes the label symmetry, and the exhaustive solution contains exactly one ordered mixture.",
+    "statement": "The current ledger uniquely identifies the physical preparation up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The only admissible root of the fourth-moment equation on the family fixed by m01 and m02 is d = 0. It fixes a = b = 1, and the mean fixes both weights to 1/2.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "id": "i01",
+    "kind": "resolution",
+    "reason": "The recurrence reduces m03 to d(d+8) = 0. The physical domain admits only d = 0. Its ordered temperatures and weights satisfy all three observations and attain 735/4, establishing both uniqueness conclusions.",
+    "scientifically_verified": false
+   }
+  ],
+  "evidence": {
+   "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+   "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+   "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+  },
+  "evidence_update": {
+   "changed_ids": [
+    "m03"
+   ],
+   "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+   "lost_all_support": []
+  },
+  "evidence_version": "sha256:883ee2320537d23c6b5ee10db07a351de7da8aa79be025b9c3f8590c555d130e",
+  "investigations": [
+   {
+    "id": "i01",
+    "reason": "The recurrence reduces m03 to d(d+8) = 0. The physical domain admits only d = 0. Its ordered temperatures and weights satisfy all three observations and attain 735/4, establishing both uniqueness conclusions.",
+    "return_condition": "Give an exhaustive solution of 𝔼[T⁴] = 41 on 0 < a < 2. Supply the ordered temperatures, weights, and exact third energy moment for every surviving preparation, or prove incompatibility. Establish target and preparation uniqueness separately with the full solution set.",
+    "scope": "Solve the exact m03 equality on the family established by m01 and m02, and use every admissible solution to determine the complete supported target set.",
+    "status": "resolved"
+   }
+  ],
+  "question_version": "sha256:77530d51cd4eed9a7e8dbcf84f3e50c53f207e5716908adfea97864e547b03aa",
+  "revision": 3,
+  "scientific_truth_verified": false
+ }
+}

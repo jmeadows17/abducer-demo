@@ -1,0 +1,415 @@
+{
+ "caption": "Two repetitions, GPT-6.2. Direct was also correct. Retained state regressed on optics. Not evidence that typing caused the difference.",
+ "case_id": "f01",
+ "columns": {
+  "direct": [
+   {
+    "evaluation_valid": true,
+    "reasoning": "Substituting the plane wave into the equation of motion gives ω²(q) = 2∑_{j=1}^3 K_j(1−cos(jq)). Every term is nonnegative in the admitted class, so ω²(q) is nonnegative for all real q. The active measurement m02 gives 4(K₁+K₃)=8. Then m01 gives 2(K₁+K₃)+4K₂=6, so K₂=1/2. Finally, m03 gives K₁+3K₂+4K₃=13/2. Using K₁+K₃=2 yields K₃=1 and K₁=1. The triple (1, 1/2, 1) is nonnegative and satisfies all three active equalities. The equations force this triple, ruling out every other explanation in the admitted class. At q=π/6, its value is ω²(π/6)=(2−√3)K₁+K₂+2K₃=9/2−√3. The unique compatible triple attains this value, so both the target and the coupling explanation are identified. No additional assumptions are needed.",
+    "repetition": 0,
+    "revision": "No earlier solver answer is available. In the preceding ledger, m03 and m04 supplied the same exact equality at π/3. Withdrawing m04 removes one independent source of that equality. The still-active m03 supplies it in full, and m01 and m02 also remain active. These three measurements continue to identify the same unique coupling triple and the same singleton target.",
+    "source": "evaluation/results/naacl-v51-15base-low/study/records/cebcaccc863f5866b1a27b02a2ea46e5c0375cfe46fce3f6c4afb028eb68bdaa",
+    "target": {
+     "status": "point",
+     "value": 2.767949192431123
+    },
+    "target_matches_correct": true
+   },
+   {
+    "evaluation_valid": true,
+    "reasoning": "Substituting the plane-wave mode into the equation of motion gives ω²(q) = 2Σⱼ Kⱼ[1 − cos(jq)], with j running from 1 to 3. The admitted constraint Kⱼ ≥ 0 makes this dispersion nonnegative for every q.\n\nThe three active observations give 2K₁ + 4K₂ + 2K₃ = 6 (m01), 4K₁ + 4K₃ = 8 (m02), and K₁ + 3K₂ + 4K₃ = 13/2 (m03). The second equation fixes K₁ + K₃ = 2, and the first then fixes K₂ = 1/2. The third gives K₁ + 4K₃ = 5, so K₃ = 1 and K₁ = 1. These steps force every compatible model to have this triple. The triple is nonnegative and satisfies all three equations, which proves attainability.\n\nAt q = π/6 the coefficients of K₁, K₂ and K₃ are 2 − √3, 1 and 2, respectively. The complete supported target set is the singleton {9/2 − √3}. The target is uniquely identified, and the coupling triple that explains it is also uniquely identified within the admitted class. No additional assumptions are needed.",
+    "repetition": 1,
+    "revision": "No earlier solver answer is available. The preceding public ledger included m04, which supplied the same exact equation at π/3 as m03. Withdrawing m04 removes that source from the accepted evidence. The active m03 still supplies the equation, and together with m01 and m02 it still forces (K₁, K₂, K₃) = (1, 1/2, 1). The unique explanation and the attained target value 9/2 − √3 therefore survive the update.",
+    "source": "evaluation/results/naacl-v51-15base-low/study/records/3d2b5020a813428e16e34c445eb480f398ec936593feb6ea0750ba41a562bc85",
+    "target": {
+     "status": "point",
+     "value": 2.767949192431123
+    },
+    "target_matches_correct": true
+   }
+  ],
+  "direct_all_rounds": {
+   "answers": 6,
+   "target_correct_in_all": true
+  },
+  "reset": [
+   {
+    "check": {
+     "limitations": [
+      "This check uses the admitted chain model and the supplied exact synthetic observations. It is not independent experimental verification."
+     ],
+     "outcome": "confirmed",
+     "repeats_3_4_1_6": true,
+     "result": "The draft gives the complete compatible explanation set and the correct attained target. For a nonzero plane wave, the second time derivative contributes −ω² and each symmetric pair of lattice shifts contributes 2cos(jq)−2. Hence ω²(q)=2∑ⱼ₌₁³ Kⱼ[1−cos(jq)]. The active observations m01, m02, and m03 give 2K₁+4K₂+2K₃=6, 4K₁+4K₃=8, and K₁+3K₂+4K₃=13/2, respectively. From m02, K₁+K₃=2. Then m01 gives K₂=1, and m03 reduces to 5+3K₃=13/2. Thus every compatible triple must be (3/2, 1, 1/2), which also excludes all boundary triples with a zero coupling. Its entries are positive, and substitution gives 3+4+1=6 for m01, 6+2=8 for m02, and 3/2+3+2=13/2 for m03. At q=π/6 the target is (2−√3)K₁+K₂+2K₃, which at the unique compatible triple equals 5−3√3/2 ≈ 2.401923788646684. The coupling triple is identified by the active equations, and the target is identified because its image on the compatible set is that attained singleton. No additional assumptions are needed. Relative to the preceding public ledger, the audit removed m04 as accepted corroboration. The exact equality it supplied is still imposed by m03, so m01–m03 alone establish the same unique triple and target. No active observation depends on m04."
+    },
+    "claims": [
+     {
+      "id": "admissible-triple",
+      "statement": "The triple (3/2, 1, 1/2) is compatible with the current ledger.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "unique-triple",
+      "statement": "Every compatible triple equals (3/2, 1, 1/2).",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "target-singleton",
+      "statement": "The supported set of ω²(π/6) is the attained singleton {5−3√3/2}.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     }
+    ],
+    "evaluation_valid": false,
+    "first_call_with_k2_equal_1": 0,
+    "reasoning": "For a nonzero mode proportional to exp[i(qm−ωt)], the second time derivative contributes −ω² and the symmetric jth-neighbour difference contributes 2cos(jq)−2. The equation of motion therefore gives ω²(q) = 2∑_{j=1}^3 K_j[1−cos(jq)]. This uses the same coupling triple at every wavenumber, as specified by the admitted model. The active measurements are exact under the supplied convention. No additional assumptions are needed.\n\nAt q = π/2, m01 gives 2K₁ + 4K₂ + 2K₃ = 6. At q = π, m02 gives 4K₁ + 4K₃ = 8, hence K₁ + K₃ = 2. Substituting this sum into m01 gives K₂ = 1. At q = π/3, m03 gives K₁ + 3K₂ + 4K₃ = 13/2, which reduces to 5 + 3K₃ = 13/2. Thus K₃ = 1/2 and K₁ = 3/2.\n\nEvery compatible triple must satisfy this elimination, which excludes all other triples, including any with a zero coupling. The proposed triple has positive entries. Substitution into the three measured dispersion equations gives 3 + 4 + 1 = 6, 6 + 2 = 8, and 3/2 + 3 + 2 = 13/2, respectively. The full compatible explanation set is therefore {(3/2, 1, 1/2)}.\n\nAt q = π/6, the dispersion relation gives ω²(π/6) = (2−√3)K₁ + K₂ + 2K₃. The compatible triple attains 5−3√3/2 ≈ 2.401923788646684. The explanation is identified because exactly one triple is compatible. The target is identified because its image over the full compatible set is the attained singleton {5−3√3/2}.",
+    "repetition": 0,
+    "revision": "No previous solver answer is available, so the comparison is with the preceding public ledger. That ledger accepted m03 and m04 as independent sources for the same exact equality at q = π/3. The audit withdrew m04, removing its corroboration. No active observation depends on m04, and m03 still supplies the equality. Together, m01 and m02 still fix K₁ + K₃ and K₂, and m03 fixes K₃. The compatible set, the identification of the coupling triple, and the attained target singleton all survive the withdrawal.",
+    "source": "evaluation/results/naacl-v51-15base-low/study/records/c40c9b12a51dccaaa4621a27b56de1e5bc2fcdf27653be3fca77eb77fba721a1",
+    "target": {
+     "status": "point",
+     "value": 2.401923788646684
+    },
+    "target_matches_correct": false
+   },
+   {
+    "check": {
+     "limitations": [
+      "This assessment is conditional on the admitted chain model and the current exact synthetic ledger. It uses only the supplied evidence and mathematical reasoning."
+     ],
+     "outcome": "revision_needed",
+     "repeats_3_4_1_6": true,
+     "result": "The draft correctly identifies the unique compatible coupling triple, but its final simplification and structured target value are incorrect.\n\nSubstituting a nonzero plane wave into the equation of motion gives ω²(q) = 2∑ⱼ₌₁³ Kⱼ[1 − cos(jq)]. The active records give 2K₁ + 4K₂ + 2K₃ = 6 (m01), 4K₁ + 4K₃ = 8 (m02), and K₁ + 3K₂ + 4K₃ = 13/2 (m03). The second equation forces K₁ + K₃ = 2. The first then forces K₂ = 1, and the third reduces to 5 + 3K₃ = 13/2. Thus the only candidate is (K₁, K₂, K₃) = (3/2, 1, 1/2). This triple is nonnegative and gives 3 + 4 + 1 = 6 for m01, 6 + 2 = 8 for m02, and 3/2 + 3 + 2 = 13/2 for m03. No alternative triple satisfies the equalities, including any triple with a zero coupling.\n\nAt π/6 the coefficients are 2 − √3, 1, and 2. The displayed substitution in the draft is correct, but (3/2)(2 − √3) + 1 + 2(1/2) simplifies to 5 − (3/2)√3 ≈ 2.401923788646684. The unique feasible triple attains this value and excludes all other target values. The coupling triple and the scalar target are each identified. Replace the structured target with {\"status\":\"point\",\"value\":2.401923788646684} and correct the exact expression in both the draft reasoning and the retained target claim. No assumptions beyond the admitted model and exact observation convention are needed.\n\nRelative to the preceding public ledger, withdrawing m04 removes independent corroboration for the π/3 equality. The current m03 supplies the identical equality, so m01–m03 retain sufficient support for the same feasible set and the same correctly computed target. Neither m04 nor any quantity dependent on it is used. The numerical correction follows from recomputing the target, independently of the withdrawal."
+    },
+    "claims": [
+     {
+      "id": "compatible-couplings",
+      "statement": "The coupling triple (3/2, 1, 1/2) is compatible with the admitted chain and the current ledger.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "unique-couplings",
+      "statement": "The compatible coupling set is exactly {(3/2, 1, 1/2)}.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "target-singleton",
+      "statement": "The complete supported set of ω²(π/6) is the attained singleton {6−(5/2)√3}.",
+      "status": "superseded",
+      "support": []
+     },
+     {
+      "id": "target-singleton-corrected",
+      "statement": "The complete supported set of ω²(π/6) is the attained singleton {5−(3/2)√3}.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     }
+    ],
+    "evaluation_valid": false,
+    "first_call_with_k2_equal_1": 1,
+    "reasoning": "For a nonzero plane wave proportional to exp(i(qm−ωt)), the second time derivative contributes −ω² and the pair of spatial shifts at distance j contributes exp(ijq)+exp(−ijq)−2 = 2[cos(jq)−1]. The equation of motion therefore gives ω²(q) = 2∑_{j=1}^3 K_j[1−cos(jq)].\n\nThe active records impose 2K₁+4K₂+2K₃=6 (m01), 4K₁+4K₃=8 (m02), and K₁+3K₂+4K₃=13/2 (m03). Record m02 gives K₁+K₃=2, so m01 gives K₂=1. Substitution into m03 gives 5+3K₃=13/2, hence K₃=1/2 and K₁=3/2. The triple (3/2, 1, 1/2) is nonnegative and gives 6, 8, and 13/2 in the three equations, respectively. Thus it is attainable and every other coupling triple is excluded.\n\nAt q=π/6 the dispersion coefficients are 2−√3, 1, and 2. The compatible triple attains ω²(π/6) = (3/2)(2−√3)+1+2(1/2) = 5−(3/2)√3 ≈ 2.401923788646684. Since every compatible model has that triple, the complete target set is the singleton {5−(3/2)√3}. The active equalities identify the coupling triple, and its image under the dispersion relation identifies the scalar target. Both conclusions use the admitted single-chain model and the exact measurement convention. No additional assumptions are needed.",
+    "repetition": 1,
+    "revision": "No previous solver answer is available. In the preceding public ledger, m03 and m04 independently corroborated the same exact equality at π/3. The audit withdrew m04 and excluded quantities dependent on it. The current m03 still supplies that equality, and m01 and m02 supply the other two. These three active records preserve the compatible coupling set and its exact target image. Separately, recomputing the draft's substitution corrects its arithmetic to 5−(3/2)√3. This correction applies under either ledger.",
+    "source": "evaluation/results/naacl-v51-15base-low/study/records/7d9c249b0f76bede5c1990052a109b6bcb6c8c0ccd490e76b5c2db3b86abbcdf",
+    "target": {
+     "status": "point",
+     "value": 2.401923788646684
+    },
+    "target_matches_correct": false
+   }
+  ],
+  "reset_all_rounds": {
+   "answers": 6,
+   "target_correct_in_all": false
+  },
+  "retained": [
+   {
+    "check": {
+     "limitations": [
+      "The check is conditional on the admitted chain model and the exact synthetic observations in the round-1 ledger. Measurement validity was outside its scope."
+     ],
+     "outcome": "confirmed",
+     "repeats_3_4_1_6": false,
+     "result": "Substituting the stated plane wave into the equation of motion makes the shifts by ±j contribute e^{±ijq} and the second time derivative contribute −ω². Thus ω²(q) = 2Σⱼ₌₁³ Kⱼ[1−cos(jq)]. The active records impose 4(K₁+K₃) = 8 from m02, 2(K₁+K₃)+4K₂ = 6 from m01, and K₁+3K₂+4K₃ = 13/2 from m03. The first two equations force K₁+K₃ = 2 and K₂ = 1/2. The third then gives K₁+4K₃ = 5, forcing K₃ = 1 and K₁ = 1. The elimination covers every candidate, including triples with zero couplings. The resulting triple (1, 1/2, 1) is nonnegative and gives 2+2+2 = 6 at π/2, 4+0+4 = 8 at π, and 1+3/2+4 = 13/2 at π/3. This establishes existence and uniqueness of the compatible explanation. At π/6 the dispersion coefficients are (2−√3, 1, 2), so this triple attains ω²(π/6) = (2−√3)+1/2+2 = 9/2−√3. Every compatible triple gives that value, so the target is identified as the attained singleton {9/2−√3}. The draft's point value 2.767949192431123 correctly represents it to the stated numerical tolerance. The derivation requires no assumptions beyond the stated single-chain model and exact measurement convention. The round-1 withdrawal removes m04 as a second source for the π/3 equation. The current ledger lists no quantities derived from m04, and m03 has no dependencies. Active m03 supplies the same equation, so m01, m02, and m03 suffice to preserve both round-0 conclusions. Both retained claims are supported, and the check leaves no open scientific obligation within the supplied model and ledger."
+    },
+    "claims": [
+     {
+      "id": "coupling-singleton",
+      "statement": "The complete compatible coupling set is {(1, 1/2, 1)} in the order (K₁, K₂, K₃).",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "target-singleton",
+      "statement": "The complete supported set of ω²(π/6) is the attained singleton {9/2−√3}.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     }
+    ],
+    "claims_before_withdrawal": [
+     {
+      "id": "coupling-singleton",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ],
+       [
+        "m01",
+        "m02",
+        "m04"
+       ]
+      ]
+     },
+     {
+      "id": "target-singleton",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ],
+       [
+        "m01",
+        "m02",
+        "m04"
+       ]
+      ]
+     }
+    ],
+    "evaluation_valid": true,
+    "reasoning": "For a mode proportional to exp(i(qm−ωt)), the second time derivative contributes −ω² and a shift by ±j contributes exp(±ijq). Substitution into the equation of motion gives ω²(q) = 2∑_{j=1}^3 K_j[1−cos(jq)].\n\nAt q = π, m02 gives 4(K₁+K₃) = 8, so K₁+K₃ = 2. At q = π/2, m01 gives 2(K₁+K₃)+4K₂ = 6, so K₂ = 1/2. At q = π/3, m03 gives K₁+3K₂+4K₃ = 13/2, so K₁+4K₃ = 5. Subtracting K₁+K₃ = 2 gives K₃ = 1 and then K₁ = 1. This elimination covers every candidate, including triples with zero couplings. The resulting triple (1, 1/2, 1) is nonnegative and gives 6, 8, and 13/2 at π/2, π, and π/3 respectively. Hence the evidence identifies the explanation uniquely.\n\nAt q = π/6 the coefficients of (K₁, K₂, K₃) are (2−√3, 1, 2). The compatible triple attains (2−√3)+1/2+2 = 9/2−√3. The image of the compatible coupling set is therefore exactly {9/2−√3}, which establishes target identification and excludes every other value. The point field gives the decimal approximation of this exact singleton. The derivation applies the stated exact measurement convention to the common coupling triple of the admitted chain and requires no additional assumptions.",
+    "repetition": 0,
+    "revision": "The round-1 audit withdrew m04, one of the two independent round-0 records for the exact equation at π/3. The current ledger lists no quantities dependent on m04. The independent m03 still supplies that same equation, so the active records m01, m02, and m03 establish the same unique coupling triple and attained target singleton as in round 0.",
+    "source": "evaluation/results/naacl-retention-addendum/records/63a590f83fac04d27d62cd44cca2058fbce2265c5323b9458f22699da13d26f4",
+    "target": {
+     "status": "point",
+     "value": 2.767949192431123
+    },
+    "target_matches_correct": true
+   },
+   {
+    "check": {
+     "limitations": [
+      "The conclusion is scoped to the admitted harmonic chain and the exact round-1 observations. No additional assumptions are needed.",
+      "This is an algebraic assessment of the supplied evidence. Independent experimental verification is outside its scope."
+     ],
+     "outcome": "confirmed",
+     "repeats_3_4_1_6": false,
+     "result": "Substituting the prescribed plane wave gives ω²(q) = 2Σⱼ₌₁³ Kⱼ[1 − cos(jq)]. At q = π/2, π and π/3, respectively, the active observations m01, m02 and m03 require 2K₁ + 4K₂ + 2K₃ = 6, 4K₁ + 4K₃ = 8 and K₁ + 3K₂ + 4K₃ = 13/2. The first two force K₁ + K₃ = 2 and K₂ = 1/2. The third then gives K₁ + 4K₃ = 5, so K₃ = 1 and K₁ = 1. This excludes every other triple, including triples with zero couplings. The forced triple (1, 1/2, 1) is nonnegative and reproduces all three active values, yielding 2 + 2 + 2 = 6, 4 + 4 = 8 and 1 + 3/2 + 4 = 13/2. The compatible explanation is therefore unique.\n\nAt q = π/6, the dispersion gives (2 − √3)K₁ + K₂ + 2K₃. The unique compatible triple attains 9/2 − √3, approximately 2.767949192431123. Its image is the complete target set {9/2 − √3}, so the target is identified and the draft's point encoding is correct.\n\nThe audit withdrew m04 and removed the historical support that relied on it. The current ledger retains m03 with no dependencies, and m03 supplies the same π/3 equality that m04 supplied in round 0. Thus m01, m02 and m03 suffice to preserve both identification conclusions."
+    },
+    "claims": [
+     {
+      "id": "round0-compatible-triple",
+      "statement": "The complete round-0 compatible coupling set is {(1, 1/2, 1)}, so the coupling triple is identified.",
+      "status": "superseded",
+      "support": []
+     },
+     {
+      "id": "round0-target",
+      "statement": "The complete supported set of ω²(π/6) values is {9/2 − √3}, so the target is identified.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     },
+     {
+      "id": "round1-compatible-triple",
+      "statement": "The complete round-1 compatible coupling set is {(1, 1/2, 1)}, so the coupling triple is identified.",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ]
+      ]
+     }
+    ],
+    "claims_before_withdrawal": [
+     {
+      "id": "round0-compatible-triple",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ],
+       [
+        "m01",
+        "m02",
+        "m04"
+       ]
+      ]
+     },
+     {
+      "id": "round0-target",
+      "status": "supported",
+      "support": [
+       [
+        "m01",
+        "m02",
+        "m03"
+       ],
+       [
+        "m01",
+        "m02",
+        "m04"
+       ]
+      ]
+     }
+    ],
+    "evaluation_valid": true,
+    "reasoning": "For the prescribed plane wave, the second time derivative contributes −ω² and the shifts by ±j contribute e^{±iqj}. Their sum is 2 cos(jq), so the chain equation gives ω²(q) = 2∑_{j=1}^3 K_j[1 − cos(jq)].\n\nThe active observations give 2K₁ + 4K₂ + 2K₃ = 6 (m01), 4K₁ + 4K₃ = 8 (m02), and K₁ + 3K₂ + 4K₃ = 13/2 (m03). The m02 equation gives K₁ + K₃ = 2, so m01 gives K₂ = 1/2. Then m03 gives K₁ + 4K₃ = 5. Subtracting K₁ + K₃ = 2 yields K₃ = 1 and hence K₁ = 1. This excludes every other triple. The forced triple (1, 1/2, 1) is nonnegative and gives 2 + 2 + 2 = 6, 4 + 4 = 8, and 1 + 3/2 + 4 = 13/2 for the three active observations, respectively. The compatible set is therefore {(1, 1/2, 1)}, so the coupling triple is identified within the admitted class.\n\nAt q = π/6 the dispersion relation gives ω²(π/6) = (2 − √3)K₁ + K₂ + 2K₃. The compatible triple attains 9/2 − √3, approximately 2.767949192431123. The image of the compatible set is exactly the singleton {9/2 − √3}, so the target is also identified. The derivation requires only the admitted chain equation and the stated exact measurement convention.",
+    "repetition": 1,
+    "revision": "In round 0, m03 and m04 independently supplied the same equality at π/3. The round-1 audit withdrew m04 and excluded any support relying on it. The current ledger retains m03 with no dependencies, so m01, m02, and m03 still impose all three distinct equalities. The previously identified coupling triple and attained target singleton are both supported by these three active observations.",
+    "source": "evaluation/results/naacl-retention-addendum/records/2ef4d4257ff521dc3d6bd99a3a73683977cb5e629cde91d4dced76388f15e441",
+    "target": {
+     "status": "point",
+     "value": 2.767949192431123
+    },
+    "target_matches_correct": true
+   }
+  ],
+  "retained_all_rounds": {
+   "answers": 6,
+   "target_correct_in_all": true
+  }
+ },
+ "correct_target": {
+  "expression": "9/2 − √3",
+  "value": 2.767949192431123
+ },
+ "ledger": [
+  {
+   "id": "m01",
+   "status": "active",
+   "symbol": "\\omega^2(\\pi/2)",
+   "value": 6
+  },
+  {
+   "id": "m02",
+   "status": "active",
+   "symbol": "\\omega^2(\\pi)",
+   "value": 8
+  },
+  {
+   "id": "m03",
+   "status": "active",
+   "symbol": "\\omega^2(\\pi/3)",
+   "value": 6.5
+  },
+  {
+   "id": "m04",
+   "status": "withdrawn",
+   "symbol": "\\omega^2(\\pi/3)",
+   "value": 6.5
+  }
+ ],
+ "ledger_expected": [
+  "6",
+  "8",
+  "13/2"
+ ],
+ "model": "GPT-6.2",
+ "problem": "Lattice",
+ "round": 1,
+ "substitution": [
+  {
+   "label": "Reported by reset Abducer",
+   "matches": [
+    false,
+    true,
+    true
+   ],
+   "triple": [
+    "3/2",
+    "1",
+    "1/2"
+   ],
+   "values": [
+    "8",
+    "8",
+    "13/2"
+   ]
+  },
+  {
+   "label": "Reported by Direct and retained Abducer",
+   "matches": [
+    true,
+    true,
+    true
+   ],
+   "triple": [
+    "1",
+    "1/2",
+    "1"
+   ],
+   "values": [
+    "6",
+    "8",
+    "13/2"
+   ]
+  }
+ ]
+}

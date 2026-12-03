@@ -1,0 +1,206 @@
+{
+ "claims": [
+  {
+   "bound_support_sets": [
+    {
+     "argument": "Given T, 2E/T is chi-square with three degrees of freedom. Its first three raw moments are 3, 3·5, and 3·5·7. Rescaling and averaging over T proves the identities.",
+     "evidence": {}
+    }
+   ],
+   "id": "c01",
+   "kind": "proof",
+   "reason": "These identities follow from the supplied momentum density and the law of total expectation.",
+   "statement": "The first three unconditional energy moments equal the corresponding temperature moments multiplied by 3/2, 15/4, and 105/8, respectively.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "Given T, 2E/T is chi-square with three degrees of freedom. Its first three raw moments are 3, 3·5, and 3·5·7. Rescaling and averaging over T proves the identities.",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The Gaussian energy-moment identities convert m01 and m02 into temperature moments 2 and 5, giving variance 5 − 2² = 1. Both observations are still active.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c02",
+   "kind": "compatibility",
+   "reason": "Every constant-temperature preparation has zero temperature variance.",
+   "statement": "A single population and a pair with equal temperatures are incompatible with the active observations.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The Gaussian energy-moment identities convert m01 and m02 into temperature moments 2 and 5, giving variance 5 − 2² = 1. Both observations are still active.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [],
+   "id": "c03",
+   "kind": "compatibility",
+   "reason": "This was the exhaustive compatibility claim for the round-0 ledger. Claim c06 records the family with its two-observation scope. Claim c07 records the additional equality required by the current ledger.",
+   "statement": "Up to component exchange, the compatible preparations have temperatures 2 − a and 2 + 1/a with respective weights 1/(1+a²) and a²/(1+a²), for exactly 0 < a < 2.",
+   "status": "superseded",
+   "support_sets": []
+  },
+  {
+   "bound_support_sets": [],
+   "id": "c04",
+   "kind": "target",
+   "reason": "The exact interval was derived for the round-0 ledger. Under the current ledger its established role is a bound by inclusion, as recorded in c08.",
+   "statement": "The complete supported set of ⟨E³⟩ is (2625/16, +∞).",
+   "status": "superseded",
+   "support_sets": []
+  },
+  {
+   "bound_support_sets": [],
+   "id": "c05",
+   "kind": "uniqueness",
+   "reason": "The number of preparations satisfying m03 and the number of distinct target values they attain require reassessment. Claim c09 retains the conditional identification result.",
+   "statement": "The active observations determine neither a unique preparation nor a unique ⟨E³⟩. An exact target value in the supported set would determine one compatible preparation up to exchange.",
+   "status": "needs_reassessment",
+   "support_sets": []
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The mean 2 and positive weights force the two temperatures to straddle 2 and fix the weights in terms of their distances a and b. Variance 1 gives ab = 1, and strict temperature positivity gives 0 < a < 2. Substitution verifies the mean and variance throughout this domain.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c06",
+   "kind": "compatibility",
+   "reason": "This family is exhaustive under m01 and m02, which are both active.",
+   "statement": "The preparations satisfying m01 and m02 are exactly the ordered mixtures with temperatures 2 − a and 2 + 1/a and respective weights 1/(1+a²) and a²/(1+a²), for 0 < a < 2, up to component exchange.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The mean 2 and positive weights force the two temperatures to straddle 2 and fix the weights in terms of their distances a and b. Variance 1 gives ab = 1, and strict temperature positivity gives 0 < a < 2. Substitution verifies the mean and variance throughout this domain.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "Given T, the fourth raw moment of 2E/T is 3·5·7·9 = 945. Consequently ⟨E⁴⟩ = (945/16)𝔼[T⁴]. The equality in m03 is therefore equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+     "evidence": {
+      "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+     }
+    }
+   ],
+   "id": "c07",
+   "kind": "compatibility",
+   "reason": "The fourth Gaussian energy-moment identity gives the additional exact criterion.",
+   "statement": "A member of the family satisfying m01 and m02 is compatible with all three active observations if and only if 𝔼[T⁴] = 41.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "Given T, the fourth raw moment of 2E/T is 3·5·7·9 = 945. Consequently ⟨E⁴⟩ = (945/16)𝔼[T⁴]. The equality in m03 is therefore equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+     "evidence_ids": [
+      "m03"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "On the exhaustive family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) is strictly decreasing for 0 < a < 2 and tends to 2625/16 at the excluded upper parameter endpoint.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c08",
+   "kind": "target",
+   "reason": "Every preparation compatible with the current ledger satisfies m01 and m02.",
+   "statement": "The current supported set of ⟨E³⟩ is contained in (2625/16, +∞).",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "On the exhaustive family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) is strictly decreasing for 0 < a < 2 and tends to 2625/16 at the excluded upper parameter endpoint.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained value fixes a, and a fixes the ordered temperatures and their weights.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c09",
+   "kind": "uniqueness",
+   "reason": "Restricting the family by m03 preserves the injectivity established under m01 and m02.",
+   "statement": "Each exact third energy moment attained under the current ledger identifies exactly one compatible preparation up to component exchange.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained value fixes a, and a fixes the ordered temperatures and their weights.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "i01",
+   "kind": "addition",
+   "reason": "The active fourth-moment equality is established, and the retained work leaves its admissible solutions undetermined.",
+   "scientifically_verified": false
+  }
+ ],
+ "evidence": {
+  "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+  "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+  "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+ },
+ "evidence_update": {
+  "changed_ids": [
+   "m03"
+  ],
+  "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+  "lost_all_support": []
+ },
+ "evidence_version": "sha256:883ee2320537d23c6b5ee10db07a351de7da8aa79be025b9c3f8590c555d130e",
+ "investigations": [
+  {
+   "id": "i01",
+   "reason": "The active fourth-moment equality is established, and the retained work leaves its admissible solutions undetermined.",
+   "return_condition": "Give an exhaustive solution of 𝔼[T⁴] = 41 on 0 < a < 2. Supply the ordered temperatures, weights, and exact third energy moment for every surviving preparation, or prove incompatibility. Establish target and preparation uniqueness separately with the full solution set.",
+   "scope": "Solve the exact m03 equality on the family established by m01 and m02, and use every admissible solution to determine the complete supported target set.",
+   "status": "active"
+  }
+ ],
+ "question_version": "sha256:77530d51cd4eed9a7e8dbcf84f3e50c53f207e5716908adfea97864e547b03aa",
+ "revision": 2,
+ "scientific_truth_verified": false
+}

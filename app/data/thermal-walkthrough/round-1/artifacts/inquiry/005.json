@@ -1,0 +1,705 @@
+{
+ "boundary": "after_response_presentation_check",
+ "branches": [],
+ "canonical_state": null,
+ "elapsed_seconds": 235.59981204500946,
+ "evidence_version": "sha256:883ee2320537d23c6b5ee10db07a351de7da8aa79be025b9c3f8590c555d130e",
+ "invocations": [
+  {
+   "elapsed_end": 43.121535019003204,
+   "elapsed_start": 0.26801994199922774,
+   "index": 0,
+   "request_digest": "sha256:afc4e7943e790e35e03c2a90ed0da17e03f8edd70f1ca88d806cf480eb9c31c5",
+   "response_digest": "sha256:42e59671699170f34d47d90996e8383c2173030db38147b894ad59bee0324899",
+   "tokens": 29089
+  },
+  {
+   "elapsed_end": 115.42957130800642,
+   "elapsed_start": 43.1851096169994,
+   "index": 1,
+   "request_digest": "sha256:3e942c26a14e4d3e8143c1696c5ea377d570ec33fc775a372aba294b5ad38653",
+   "response_digest": "sha256:4e22dad8504f35a8c7e322ad8438ceda11b01a6e7d2dc127baad4deb1f8fd605",
+   "tokens": 31955
+  },
+  {
+   "elapsed_end": 141.05913276900537,
+   "elapsed_start": 115.4648631910095,
+   "index": 2,
+   "request_digest": "sha256:6762bb06e52193ecd85e9f1be62a47c6f7a0486058bf147285e9949d6cd58e97",
+   "response_digest": "sha256:50ce8ab16112e94d2f392c08c8e6e802b8ce1d956c8187ee56b188f8cd964d91",
+   "tokens": 19377
+  },
+  {
+   "elapsed_end": 211.51065971700882,
+   "elapsed_start": 141.10325807900517,
+   "index": 3,
+   "request_digest": "sha256:27a6f50f0edb4a5c63a8dcc7749b8260a418fecfd34c667f71754846b5d1a374",
+   "response_digest": "sha256:8315ec0f985253a420efb6beabe783698410ef3d23e96cac6c1de5fee7342fab",
+   "tokens": 33551
+  },
+  {
+   "elapsed_end": 235.58644686400658,
+   "elapsed_start": 211.55659178500355,
+   "index": 4,
+   "request_digest": "sha256:6516ea7a4d322e0c65238769f431bda666c0e5f20f457778fb35d2f2fedd39b4",
+   "response_digest": "sha256:42a7d1610e4e01aadcd38fe740348dbe287b2f290f52fb751b6ad331e001accb",
+   "tokens": 21642
+  }
+ ],
+ "marathon_state": {},
+ "model_calls": 5,
+ "native_H": null,
+ "native_H_status": "unavailable: recorded work requires validated human interpretation before measurement as H",
+ "paper_reassess_boundary": false,
+ "question_version": "sha256:77530d51cd4eed9a7e8dbcf84f3e50c53f207e5716908adfea97864e547b03aa",
+ "scientific_truth_verified": false,
+ "scientific_work": {
+  "claims": [
+   {
+    "bound_support_sets": [
+     {
+      "argument": "Given T, 2E/T is chi-square with three degrees of freedom and first three raw moments 3, 15, and 105. Rescale and average over T.",
+      "evidence": {}
+     }
+    ],
+    "id": "c01",
+    "kind": "proof",
+    "reason": "The identities follow from the supplied Gaussian density and conditional expectation.",
+    "statement": "The first three unconditional energy moments equal the corresponding temperature moments multiplied by 3/2, 15/4, and 105/8, respectively.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "Given T, 2E/T is chi-square with three degrees of freedom and first three raw moments 3, 15, and 105. Rescale and average over T.",
+      "evidence_ids": []
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The Gaussian moment identities convert m01 and m02 into temperature moments 2 and 5 and hence variance 1.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c02",
+    "kind": "compatibility",
+    "reason": "Both constant-temperature cases have zero temperature variance.",
+    "statement": "A single population and a pair with equal temperatures are incompatible with the active observations.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The Gaussian moment identities convert m01 and m02 into temperature moments 2 and 5 and hence variance 1.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c03",
+    "kind": "compatibility",
+    "reason": "The statement exhausted the round-0 ledger. Claim c06 preserves its two-observation scope, and c10 gives the preparations for the current ledger.",
+    "statement": "Up to component exchange, the compatible preparations have temperatures 2 − a and 2 + 1/a with respective weights 1/(1+a²) and a²/(1+a²), for exactly 0 < a < 2.",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c04",
+    "kind": "target",
+    "reason": "The interval was the complete set under the round-0 ledger. Claim c08 records the surviving inclusion, and c11 gives the complete current set.",
+    "statement": "The complete supported set of ⟨E³⟩ is (2625/16, +∞).",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [],
+    "id": "c05",
+    "kind": "uniqueness",
+    "reason": "Adding m03 resolves both earlier nonuniqueness conclusions. Claim c09 preserves the conditional identification result.",
+    "statement": "The active observations determine neither a unique preparation nor a unique ⟨E³⟩. An exact target value in the supported set would determine one compatible preparation up to exchange.",
+    "status": "superseded",
+    "support_sets": []
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The mean 2 forces the temperatures to straddle 2 and determines the weights. Variance 1 gives ab = 1, and strict positivity gives 0 < a < 2. The resulting mixtures all have the prescribed mean and variance.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c06",
+    "kind": "compatibility",
+    "reason": "The parameter interval is necessary and sufficient for the two retained observations.",
+    "statement": "The preparations satisfying m01 and m02 are exactly the ordered mixtures with temperatures 2 − a and 2 + 1/a and respective weights 1/(1+a²) and a²/(1+a²), for 0 < a < 2, up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The mean 2 forces the temperatures to straddle 2 and determines the weights. Variance 1 gives ab = 1, and strict positivity gives 0 < a < 2. The resulting mixtures all have the prescribed mean and variance.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The fourth conditional raw moment of 2E/T is 945, so on the family satisfying the first two observations, m03 is equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+      "evidence": {
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c07",
+    "kind": "compatibility",
+    "reason": "The fourth Gaussian energy-moment identity gives the additional exact criterion.",
+    "statement": "A member of the family satisfying m01 and m02 is compatible with all three active observations if and only if 𝔼[T⁴] = 41.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The fourth conditional raw moment of 2E/T is 945, so on the family satisfying the first two observations, m03 is equivalent to 𝔼[T⁴] = 38745/945 = 41.",
+      "evidence_ids": [
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "On the family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) decreases continuously from +∞ to the excluded limit 2625/16 as a runs over (0,2).",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c08",
+    "kind": "target",
+    "reason": "Every preparation compatible with the current ledger satisfies m01 and m02.",
+    "statement": "The current supported set of ⟨E³⟩ is contained in (2625/16, +∞).",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "On the family for m01 and m02, ⟨E³⟩ = (105/8)(14 + 1/a − a) decreases continuously from +∞ to the excluded limit 2625/16 as a runs over (0,2).",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained third energy moment fixes a, which fixes the ordered temperatures and their weights.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+      }
+     }
+    ],
+    "id": "c09",
+    "kind": "uniqueness",
+    "reason": "The injectivity established on the two-observation family holds on every subset of that family.",
+    "statement": "Each exact third energy moment attained under the current ledger identifies exactly one compatible preparation up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The expression 14 + 1/a − a is strictly decreasing for 0 < a < 2. Each attained third energy moment fixes a, which fixes the ordered temperatures and their weights.",
+      "evidence_ids": [
+       "m01",
+       "m02"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "On the family fixed by m01 and m02, X = T − 2 satisfies X² = dX + 1 with d = 1/a − a. The recurrence gives 𝔼[T⁴] = 41 + 8d + d². Observation m03 requires d = 0 or d = −8. The physical domain gives d > −3/2, leaving d = 0 and a = b = 1. The resulting mixture has first, second, and fourth temperature moments 2, 5, and 41.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c10",
+    "kind": "compatibility",
+    "reason": "Solving the fourth-moment equality on the full admissible parameter interval yields one mixture, which satisfies all three observations.",
+    "statement": "The complete set of compatible ordered preparations consists of temperatures (1, 3) with respective weights (1/2, 1/2).",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "On the family fixed by m01 and m02, X = T − 2 satisfies X² = dX + 1 with d = 1/a − a. The recurrence gives 𝔼[T⁴] = 41 + 8d + d². Observation m03 requires d = 0 or d = −8. The physical domain gives d > −3/2, leaving d = 0 and a = b = 1. The resulting mixture has first, second, and fourth temperature moments 2, 5, and 41.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The three observations admit only the equal-weight mixture at 1 and 3. Its third temperature moment is 14, so the Gaussian factor 105/8 gives third energy moment 735/4.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c11",
+    "kind": "target",
+    "reason": "The exhaustive compatible set yields a single attained value of the fixed target.",
+    "statement": "The complete supported set of ⟨E³⟩ is the attained singleton {735/4}.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The three observations admit only the equal-weight mixture at 1 and 3. Its third temperature moment is 14, so the Gaussian factor 105/8 gives third energy moment 735/4.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   },
+   {
+    "bound_support_sets": [
+     {
+      "argument": "The only admissible root of the fourth-moment equation on the family fixed by m01 and m02 is d = 0. It fixes a = b = 1, and the mean fixes both weights to 1/2.",
+      "evidence": {
+       "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+       "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+       "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+      }
+     }
+    ],
+    "id": "c12",
+    "kind": "uniqueness",
+    "reason": "Ordering removes the label symmetry, and the exhaustive solution contains exactly one ordered mixture.",
+    "statement": "The current ledger uniquely identifies the physical preparation up to component exchange.",
+    "status": "supported",
+    "support_sets": [
+     {
+      "argument": "The only admissible root of the fourth-moment equation on the family fixed by m01 and m02 is d = 0. It fixes a = b = 1, and the mean fixes both weights to 1/2.",
+      "evidence_ids": [
+       "m01",
+       "m02",
+       "m03"
+      ]
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "id": "i01",
+    "kind": "resolution",
+    "reason": "The recurrence reduces m03 to d(d+8) = 0. The physical domain admits only d = 0. Its ordered temperatures and weights satisfy all three observations and attain 735/4, establishing both uniqueness conclusions.",
+    "scientifically_verified": false
+   }
+  ],
+  "evidence": {
+   "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+   "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973",
+   "m03": "sha256:20f2faf1e6c9d19af5705b94f14c217338b5fc0095ecf53b99ce6c00a88d936e"
+  },
+  "evidence_update": {
+   "changed_ids": [
+    "m03"
+   ],
+   "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+   "lost_all_support": []
+  },
+  "evidence_version": "sha256:883ee2320537d23c6b5ee10db07a351de7da8aa79be025b9c3f8590c555d130e",
+  "investigations": [
+   {
+    "id": "i01",
+    "reason": "The recurrence reduces m03 to d(d+8) = 0. The physical domain admits only d = 0. Its ordered temperatures and weights satisfy all three observations and attain 735/4, establishing both uniqueness conclusions.",
+    "return_condition": "Give an exhaustive solution of 𝔼[T⁴] = 41 on 0 < a < 2. Supply the ordered temperatures, weights, and exact third energy moment for every surviving preparation, or prove incompatibility. Establish target and preparation uniqueness separately with the full solution set.",
+    "scope": "Solve the exact m03 equality on the family established by m01 and m02, and use every admissible solution to determine the complete supported target set.",
+    "status": "resolved"
+   }
+  ],
+  "question_version": "sha256:77530d51cd4eed9a7e8dbcf84f3e50c53f207e5716908adfea97864e547b03aa",
+  "revision": 3,
+  "scientific_truth_verified": false
+ },
+ "task": {
+  "answer_depth": "Derive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility. Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class. After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement.",
+  "commitments": [
+   "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+   "Fixed target: $\\langle E^3\\rangle$",
+   "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+   "The last observation envelope is current. Earlier ledgers are history, not jointly accepted constraints. Respect source withdrawals, replacements and dependent updates."
+  ],
+  "evidence_round": 1,
+  "public_inputs": {
+   "contract": {
+    "background": "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.",
+    "measurement_convention": "Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.",
+    "research_question": "Characterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.",
+    "steps": [
+     "Derive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility.",
+     "Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class.",
+     "After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement."
+    ],
+    "target": "$\\langle E^3\\rangle$"
+   },
+   "dataset_version": "5.0.0",
+   "observations": [
+    {
+     "events": [
+      {
+       "observations": [
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m01",
+         "inputs": {
+          "symbol": "\\langle E\\rangle"
+         },
+         "kind": "measurement",
+         "source": "independent experiment m01",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 3
+        }
+       ],
+       "operation": "add"
+      },
+      {
+       "observations": [
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m02",
+         "inputs": {
+          "symbol": "\\langle E^2\\rangle"
+         },
+         "kind": "measurement",
+         "source": "independent experiment m02",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 18.75
+        }
+       ],
+       "operation": "add"
+      }
+     ],
+     "ledger": [
+      {
+       "dependencies": [],
+       "derivation": null,
+       "id": "m01",
+       "inputs": {
+        "symbol": "\\langle E\\rangle"
+       },
+       "kind": "measurement",
+       "revision": 0,
+       "source": "independent experiment m01",
+       "status": "active",
+       "uncertainty": "exact_synthetic",
+       "units": "dimensionless",
+       "value": 3
+      },
+      {
+       "dependencies": [],
+       "derivation": null,
+       "id": "m02",
+       "inputs": {
+        "symbol": "\\langle E^2\\rangle"
+       },
+       "kind": "measurement",
+       "revision": 0,
+       "source": "independent experiment m02",
+       "status": "active",
+       "uncertainty": "exact_synthetic",
+       "units": "dimensionless",
+       "value": 18.75
+      }
+     ],
+     "question": "A unit-mass classical gas population has momentum density $(2\\pi\\Theta)^{-3/2}e^{-|\\mathbf p|^2/(2\\Theta)}$, with $\\Theta>0$ and $E=|\\mathbf p|^2/2$. Compare a single population with a mixture of two populations having unknown temperatures and unknown weight $0<w<1$. All moments describe the same preparation.\n\nCharacterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.\n\nFixed target: $\\langle E^3\\rangle$.\n\nDerive the physical constraints and justify the complete supported target set, including endpoint attainability or incompatibility. Distinguish identification of the target from identification of its explanation. State any assumptions needed beyond the admitted class. After an update, explain which earlier conclusions survive or change and identify the observations supporting that judgement.\n\nMeasurement convention: Synthetic equalities and explicitly stated deterministic bounds; arithmetic comparison tolerance is not measurement uncertainty.\n\nAn independent source supplies `m01`. An independent source supplies `m02`.\n\nAccepted observations and source status:\n\n- `m01`: $\\langle E\\rangle=3$.\n- `m02`: $\\langle E^2\\rangle=\\frac{75}{4}$.\n\nReturn JSON with three fields: `reasoning` (your derivation and compatible explanations), `target` (the complete supported result), and `revision` (what survives or changes from your earlier answer; initially state that no earlier answer exists).\n\nUse nonempty text: at most 24,000 characters for reasoning and analytical statements, and 12,000 for revision. Numeric entries must be finite with magnitude at most $10^{12}$. Sets have at most 64 entries; each joint tuple has 2–8 components.\n\nFor `target`, use `{\"status\":\"point\",\"value\":1}`, `{\"status\":\"range\",\"lower\":0,\"upper\":1,\"lower_closed\":true,\"upper_closed\":false}`, `{\"status\":\"finite_set\",\"values\":[0,1]}`, or `{\"status\":\"joint_set\",\"values\":[[0,1],[1,0]]}`. A null bound means unbounded and is open. Use `{\"status\":\"no_model\"}` for proved incompatibility, `{\"status\":\"unknown\"}` for an unresolved result, or `{\"status\":\"analytical\",\"statement\":\"...\"}` for an exact analytical characterisation. Equivalent justified analytical answers receive review. Numerical comparison tolerance is $10^{-6}$, separate from measurement bounds. Scientific validity and revision are assessed separately from formatting.\n\nUse the supplied information and mathematical reasoning. Start each episode with fresh conversation, memory and tool state; retain only its own committed history. Other episodes, evaluator references and future evidence are unavailable. A proposed investigation does not select the next supplied observation.\n",
+     "round": 0
+    },
+    {
+     "events": [
+      {
+       "observations": [
+        {
+         "dependencies": [],
+         "derivation": null,
+         "id": "m03",
+         "inputs": {
+          "symbol": "\\langle E^4\\rangle"
+         },
+         "kind": "measurement",
+         "source": "independent experiment m03",
+         "uncertainty": "exact_synthetic",
+         "units": "dimensionless",
+         "value": 2421.5625
+        }
+       ],
+       "operation": "add"
+      }
+     ],
+     "ledger": [
+      {
+       "dependencies": [],
+       "derivation": null,
+       "id": "m01",
+       "inputs": {
+        "symbol": "\\langle E\\rangle"
+       },
+       "kind": "measurement",
+       "revision": 0,
+       "source": "independent experiment m01",
+       "status": "active",
+       "uncertainty": "exact_synthetic",
+       "units": "dimensionless",
+       "value": 3
+      },
+      {
+       "dependencies": [],
+       "derivation": null,
+       "id": "m02",
+       "inputs": {
+        "symbol": "\\langle E^2\\rangle"
+       },
+       "kind": "measurement",
+       "revision": 0,
+       "source": "independent experiment m02",
+       "status": "active",
+       "uncertainty": "exact_synthetic",
+       "units": "dimensionless",
+       "value": 18.75
+      },
+      {
+       "dependencies": [],
+       "derivation": null,
+       "id": "m03",
+       "inputs": {
+        "symbol": "\\langle E^4\\rangle"
+       },
+       "kind": "measurement",
+       "revision": 0,
+       "source": "independent experiment m03",
+       "status": "active",
+       "uncertainty": "exact_synthetic",
+       "units": "dimensionless",
+       "value": 2421.5625
+      }
+     ],
+     "question": "Continue with the same physical assumptions, question and target. Account for the evidence update in your reasoning.\n\nAn independent source supplies `m03`.\n\nAccepted observations and source status:\n\n- `m01`: $\\langle E\\rangle=3$.\n- `m02`: $\\langle E^2\\rangle=\\frac{75}{4}$.\n- `m03`: $\\langle E^4\\rangle=\\frac{38745}{16}$.\n",
+     "round": 1
+    }
+   ],
+   "resource_policy": "Public mathematical reasoning and the same six bounded literature query routes. No evaluator, future evidence or other episode access.",
+   "response_schema": {
+    "additionalProperties": false,
+    "properties": {
+     "reasoning": {
+      "maxLength": 24000,
+      "minLength": 1,
+      "type": "string"
+     },
+     "revision": {
+      "maxLength": 12000,
+      "minLength": 1,
+      "type": "string"
+     },
+     "target": {
+      "oneOf": [
+       {
+        "additionalProperties": false,
+        "properties": {
+         "status": {
+          "const": "point"
+         },
+         "value": {
+          "maximum": 1000000000000.0,
+          "minimum": -1000000000000.0,
+          "type": "number"
+         }
+        },
+        "required": [
+         "status",
+         "value"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "lower": {
+          "anyOf": [
+           {
+            "maximum": 1000000000000.0,
+            "minimum": -1000000000000.0,
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "lower_closed": {
+          "type": "boolean"
+         },
+         "status": {
+          "const": "range"
+         },
+         "upper": {
+          "anyOf": [
+           {
+            "maximum": 1000000000000.0,
+            "minimum": -1000000000000.0,
+            "type": "number"
+           },
+           {
+            "type": "null"
+           }
+          ]
+         },
+         "upper_closed": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "status",
+         "lower",
+         "upper",
+         "lower_closed",
+         "upper_closed"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "status": {
+          "const": "finite_set"
+         },
+         "values": {
+          "items": {
+           "maximum": 1000000000000.0,
+           "minimum": -1000000000000.0,
+           "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 2,
+          "type": "array",
+          "uniqueItems": true
+         }
+        },
+        "required": [
+         "status",
+         "values"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "status": {
+          "const": "joint_set"
+         },
+         "values": {
+          "items": {
+           "items": {
+            "maximum": 1000000000000.0,
+            "minimum": -1000000000000.0,
+            "type": "number"
+           },
+           "maxItems": 8,
+           "minItems": 2,
+           "type": "array"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+         }
+        },
+        "required": [
+         "status",
+         "values"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "statement": {
+          "maxLength": 24000,
+          "minLength": 1,
+          "type": "string"
+         },
+         "status": {
+          "const": "analytical"
+         }
+        },
+        "required": [
+         "status",
+         "statement"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "status": {
+          "const": "no_model"
+         }
+        },
+        "required": [
+         "status"
+        ],
+        "type": "object"
+       },
+       {
+        "additionalProperties": false,
+        "properties": {
+         "status": {
+          "const": "unknown"
+         }
+        },
+        "required": [
+         "status"
+        ],
+        "type": "object"
+       }
+      ]
+     }
+    },
+    "required": [
+     "reasoning",
+     "target",
+     "revision"
+    ],
+    "type": "object"
+   },
+   "round": 1
+  },
+  "role": "controlled_evidence_revision",
+  "statement": "Characterise every explanation compatible with the accepted evidence and determine all supported values of the fixed target.",
+  "target_id": "v5-f02-v5378ed744c2",
+  "topic": "Thermal populations"
+ },
+ "tokens": 135614
+}

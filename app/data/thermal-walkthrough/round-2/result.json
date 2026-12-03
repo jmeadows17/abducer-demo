@@ -1,0 +1,59 @@
+{
+ "execution": {
+  "binding": {
+   "authority": "public_task_ordinary_inquiry",
+   "charter_digest": "sha256:f30ae9aa0c0be2da7d61b3b690e0d0dc60257cef93f03d67ef059b32dd6b1e86",
+   "charter_path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/bootstrap/authorship/target-charter/result.json",
+   "execution_route": "ordinary",
+   "run_id": "f02-v5378ed744c2-r0-abducer_v5",
+   "scientific_truth_verified": false,
+   "target_id": "v5-f02-v5378ed744c2",
+   "task_digest": "sha256:170c7cf669c23a60d7dfd8ec30c59b847dcb1eb017616984d1e5224d40073497"
+  },
+  "inquiry_checkpoints": [
+   {
+    "boundary": "before_evidence_update",
+    "digest": "sha256:bc988c66705ef88949c12615ab1180aadba328c0a59f41db2eae5982cf64e4cc",
+    "elapsed_seconds": 0.1615425560012227,
+    "path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/inquiry/000.json"
+   },
+   {
+    "boundary": "after_evidence_update",
+    "digest": "sha256:915278110e217d128b0297764b4c38678e6dc71de4aaf5c5da0737a212fae520",
+    "elapsed_seconds": 40.80379179499869,
+    "path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/inquiry/001.json"
+   },
+   {
+    "boundary": "after_reassessment",
+    "digest": "sha256:17686f28f0d97cdf8a9f39b16edc037a596acaafbbe2728ebf4f1b810f760dfa",
+    "elapsed_seconds": 125.88335621399165,
+    "path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/inquiry/002.json"
+   },
+   {
+    "boundary": "after_response_presentation_check",
+    "digest": "sha256:f6f74fa70c567db5f5046d35b15d18859e11e34fa04276fed4577c0d1b0a3e21",
+    "elapsed_seconds": 153.66675752699666,
+    "path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/inquiry/003.json"
+   }
+  ]
+ },
+ "projection": {
+  "response": {
+   "reasoning": "Let T be the temperature of the population from which a particle is drawn. Its distribution is given by the population weights, which are shared by all moments of the same preparation. Conditional on T, the three momentum coordinates are independent centered Gaussians of variance T. Thus 2E/T has a chi-square distribution with three degrees of freedom and first three raw moments 3, 15, and 105. Averaging over T gives ⟨E⟩ = (3/2)𝔼[T], ⟨E²⟩ = (15/4)𝔼[T²], and ⟨E³⟩ = (105/8)𝔼[T³].\n\nThe active exact observations m01 (⟨E⟩ = 3) and m02 (⟨E²⟩ = 75/4) imply 𝔼[T] = 2, 𝔼[T²] = 5, and Var(T) = 1. A single population and a mixture with equal component temperatures both have zero temperature variance, so both are incompatible. With two distinct temperatures and positive weights, the mean lies strictly between the temperatures. Write them in increasing order as 2 − a and 2 + b, with a, b > 0. The mean fixes their respective weights at b/(a+b) and a/(a+b). The variance with those weights is ab, so b = 1/a. Positivity of the colder temperature requires 0 < a < 2. Conversely, every a in (0, 2) gives finite positive temperatures 2 − a and 2 + 1/a with respective weights 1/(1+a²) and a²/(1+a²), both strictly between zero and one. These mixtures have mean temperature 2 and variance 1, so they satisfy both observations. This is the full compatible family up to component exchange.\n\nFor X = T − 2, the two possible values −a and 1/a satisfy X² = (1/a − a)X + 1. Multiplying by X and taking expectations gives 𝔼[X³] = 1/a − a because 𝔼[X] = 0 and 𝔼[X²] = 1. Expanding (2+X)³ yields ⟨E³⟩ = (105/8)(14 + 1/a − a). This function is continuous and strictly decreasing on (0, 2), with derivative −(105/8)(1 + 1/a²).\n\nAs a approaches 2 from below, ⟨E³⟩ approaches 2625/16. The endpoint is excluded because a = 2 would give a colder temperature of zero. As a approaches zero from above, ⟨E³⟩ tends to +∞, while every admissible preparation has a finite target value. Continuity gives every finite value above 2625/16, so the complete supported set is (2625/16, +∞). The active observations leave both the target and the preparation undetermined. Strict decrease means that each specified exact value in the interval identifies exactly one compatible preparation up to component exchange. The derivation requires only the admitted population class and the active exact synthetic observations.",
+   "revision": "The round-2 audit withdrew m03, so the earlier fourth-energy-moment equality ⟨E⁴⟩ = 38745/16 and the derived constraint 𝔼[T⁴] = 41 no longer restrict compatibility. The round-1 singleton {735/4} and the unique equal-weight preparation at temperatures 1 and 3 depended on m03. Investigation i01 was resolved for round 1 and is retired for round 2.\n\nThe retained observations m01 and m02 still imply mean temperature 2 and variance 1. They exclude constant-temperature preparations and restore the full round-0 mixture family and the open target interval (2625/16, +∞). The former round-1 preparation remains compatible at a = 1 and still attains 735/4. The strict monotonicity result still holds on the full family, so each specified exact attainable target identifies one preparation up to component exchange.",
+   "target": {
+    "lower": 164.0625,
+    "lower_closed": false,
+    "status": "range",
+    "upper": null,
+    "upper_closed": false
+   }
+  },
+  "response_digest": "sha256:e301c239d1cff40a179435905f694d07733e7b2f179a965409d213f1bd109e37",
+  "scientific_truth_verified": false,
+  "source_digest": "sha256:04b0433e7dbb21785f314bcf9058e0627875dc9519d626ecc4b5fd39a972c862",
+  "source_path": "agentic/runs/public_tasks/f02-v5378ed744c2-r0-abducer_v5/round-002/response-sources.json",
+  "status": "direct_runtime_response_requires_scientific_review"
+ },
+ "status": "completed"
+}

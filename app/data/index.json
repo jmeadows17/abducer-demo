@@ -1,0 +1,447 @@
+{
+ "format": 1,
+ "live": [
+  {
+   "key": "lattice",
+   "label": "Lattice · duplicate m04 withdrawn",
+   "recorded_calls": 3,
+   "round": 1,
+   "run": "lattice-retained-gpt62-rep0",
+   "withdrawn": [
+    "m04"
+   ]
+  },
+  {
+   "key": "thermal",
+   "label": "Thermal · m03 withdrawn",
+   "recorded_calls": 3,
+   "round": 2,
+   "run": "thermal-retained-gpt62-rep0",
+   "withdrawn": [
+    "m03"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "case_id": "f02",
+   "condition": "abducer_v5",
+   "effort": "high",
+   "episode_id": "f02-v5378ed744c2",
+   "id": "thermal-walkthrough",
+   "label": "Thermal · walkthrough (paper §4)",
+   "model": "GPT-6.2",
+   "note": "Historical development run, high effort, retained state; no answer check. Separate from the all-low evaluation runs.",
+   "problem": "Thermal",
+   "repetition": 0,
+   "rounds": [
+    {
+     "round": 0,
+     "source": "evaluation/results/frozen-v5-ordinary-inquiry-2026-11-25/json-transport-thermal/fidelity-and-trajectories.json",
+     "submission_id": "cc647c88ab00e80c5b463e68"
+    },
+    {
+     "round": 1,
+     "source": "evaluation/results/frozen-v5-ordinary-inquiry-2026-11-25/json-transport-thermal/fidelity-and-trajectories.json",
+     "submission_id": "7d2cb41d03770a44bb339a74"
+    },
+    {
+     "round": 2,
+     "source": "evaluation/results/frozen-v5-ordinary-inquiry-2026-11-25/json-transport-thermal/fidelity-and-trajectories.json",
+     "submission_id": "c703bd3802932601af9f665b"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f01",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f01-v5f797d444fb",
+   "id": "lattice-retained-gpt62-rep0",
+   "label": "Lattice · retained · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Lattice",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/1c66391966058c02b3aab8e28bd74ba903e0324e0939489cf1231883cc200fd5"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/63a590f83fac04d27d62cd44cca2058fbce2265c5323b9458f22699da13d26f4"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/612c1a60de8780d1b438e4b4656d3312108548a50d2d6e629dbb02126b5fceb3"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f01",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f01-v5f797d444fb",
+   "id": "lattice-retained-gpt62-rep1",
+   "label": "Lattice · retained · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Lattice",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/242c959acc0178b056370ce2cfed5fa0ab68758e3c99d8dfcaa6e3ec3d7e5fcc"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/2ef4d4257ff521dc3d6bd99a3a73683977cb5e629cde91d4dced76388f15e441"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/71eae97b83accdee065f781c8450f9ef2c220479b9c080f10bbc3ae3bfa4c46b"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f02",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f02-v58defddef71",
+   "id": "thermal-retained-gpt62-rep0",
+   "label": "Thermal · retained · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Thermal",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/0bad0a74ad03ffe6b24a67a15c32326b8f086254ff21f80253f70fd7db4d350a"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/d103d0441e05232b979bcc48fbe78a04f240a6210dc5213402a6ce83d79400a6"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/f2c9514fc13fc5607db7f84d345c9121ae113894bd452693319f07ba5a70515c"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f02",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f02-v58defddef71",
+   "id": "thermal-retained-gpt62-rep1",
+   "label": "Thermal · retained · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Thermal",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/eac1cc51fc56fe3ea3dbccac0c5cca9ebc08a8973724c8926c47cd5fcee58071"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/8b907417bf6e7a7d3607fa03bf8bc31cae6244d762cadb750aea703aa30a9146"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/7402b7f54da24fa0b66224baa4227cb57bbf9efe27ad4d973d1dade318e46658"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f03",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f03-v5015cfe2a45",
+   "id": "optical-retained-gpt62-rep0",
+   "label": "Optical · retained · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Optical",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/b40c073f6ff339bd97b4e3827223647482f2fffe25fb40e1da86757c731f6d90"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/c09307d28f32fd33ebaac5a3d5183fe68309499826ca5ba1d67fdb784bd2f489"
+    },
+    {
+     "evaluation_valid": null,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/d05e659e0e03e409464e3f4c33013111e57461ea7fd9f82bf224642baeb998a5"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f03",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f03-v5015cfe2a45",
+   "id": "optical-retained-gpt62-rep1",
+   "label": "Optical · retained · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Optical",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum/records/7ff83c31b278a0e7c0ac1f74061bb0fe1804d7e6d0cd76d1479a357381281c40"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum/records/ac5066b0739c7a33d7f3be4325e20f876c5de80184900ec8ee3f389ada9c74df"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum/records/e72352fd4cf5035579b7e6488d11f5000422f4443556279fdfb3855ad5e832f1"
+    }
+   ],
+   "state": "retained"
+  },
+  {
+   "case_id": "f01",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f01-v5f797d444fb",
+   "id": "lattice-reset-gpt62-rep0",
+   "label": "Lattice · reset · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Lattice",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/a14804b476462bb5970be63dc970264f834f85a0e041d80859953d8d1090a9df"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/c40c9b12a51dccaaa4621a27b56de1e5bc2fcdf27653be3fca77eb77fba721a1"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/6386631f7d3715e00fdd9ed0cd730371e2c5d1151bb8c3624d9440b80c8f474e"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f01",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f01-v5f797d444fb",
+   "id": "lattice-reset-gpt62-rep1",
+   "label": "Lattice · reset · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Lattice",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/d16239b265c282d48e3c5905d0f2ceeea998c3d2e6dccfaa650ea779402192ad"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/7d9c249b0f76bede5c1990052a109b6bcb6c8c0ccd490e76b5c2db3b86abbcdf"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/6de1fded0a82736291bcf10dbca37874dbb96f185e8b49c479c0c80b17013196"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f02",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f02-v58defddef71",
+   "id": "thermal-reset-gpt62-rep0",
+   "label": "Thermal · reset · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Thermal",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/b2cf5b1e068c22d3f6c046897d16140430c4c23dce6aa0a2ed2936adb7316253"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/3c46c9d7a15f1d99e36a85d74bae627635eddf7bc7929642864d1c911a0c8ed4"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/d12d24148ee738cd1da8fae66e0f13da187e4517338417e534bf63a59b422361"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f02",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f02-v58defddef71",
+   "id": "thermal-reset-gpt62-rep1",
+   "label": "Thermal · reset · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Thermal",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/11708a712d5c00034dad1b769f19f573e6f3b1658f19b9affc04d2f95ebfc264"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/b9192bb68fc475e320f88baea59515610f066917c4d10173a55d94d451251fc8"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/491d482c56754531caabdab70d4b2d00f1039751f1922f61028b4aa06618c8e4"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f03",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f03-v5015cfe2a45",
+   "id": "optical-reset-gpt62-rep0",
+   "label": "Optical · reset · GPT-6.2 · repetition 0",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Optical",
+   "repetition": 0,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/fa5e5751c9fe9cfe7106e88d36031d5bb14bfd74d76cfe1b3a4440fa145730b6"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/bc1b2c6c0faeef71030b094f4698c363a8b123e9c3d60d9f7338ad9969206b69"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/48e5de0b19868dc29dd31f94247a59446860f543fd5dfe708aff785cc9ce13f8"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f03",
+   "condition": "abducer_reset_v5",
+   "effort": "low",
+   "episode_id": "f03-v5015cfe2a45",
+   "id": "optical-reset-gpt62-rep1",
+   "label": "Optical · reset · GPT-6.2 · repetition 1",
+   "model": "GPT-6.2",
+   "note": "Evaluation run, low effort, with a same-model answer check. Every round starts from an empty state.",
+   "problem": "Optical",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/2923212a547690545a854be4c553e0929c1ba4ee56594f1528670463ee567a6b"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 1,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/55d452a65d3031ce0a48dc7ea316903d9ec073551e86952a6ef03562dc0aa689"
+    },
+    {
+     "evaluation_valid": true,
+     "round": 2,
+     "source": "evaluation/results/naacl-v51-15base-low/study/records/f9b3642c18928d0587b2af8195ce33f8e9fa7415d421d89b2627e3e5c9df7ede"
+    }
+   ],
+   "state": "reset"
+  },
+  {
+   "case_id": "f03",
+   "condition": "abducer_retained_v5",
+   "effort": "low",
+   "episode_id": "f03-v5015cfe2a45",
+   "id": "optical-retained-gpt56-rep1",
+   "label": "Optical · retained · GPT-5.6 · repetition 1",
+   "model": "GPT-5.6",
+   "note": "Evaluation run, low effort, with a same-model answer check. Claims and investigations carry over between rounds.",
+   "problem": "Optical",
+   "repetition": 1,
+   "rounds": [
+    {
+     "evaluation_valid": true,
+     "round": 0,
+     "source": "evaluation/results/naacl-retention-addendum-gpt56-low/records/7ff83c31b278a0e7c0ac1f74061bb0fe1804d7e6d0cd76d1479a357381281c40"
+    },
+    {
+     "evaluation_valid": false,
+     "round": 1,
+     "source": "evaluation/results/naacl-retention-addendum-gpt56-low/records/ac5066b0739c7a33d7f3be4325e20f876c5de80184900ec8ee3f389ada9c74df"
+    },
+    {
+     "evaluation_valid": null,
+     "round": 2,
+     "source": "evaluation/results/naacl-retention-addendum-gpt56-low/records/e72352fd4cf5035579b7e6488d11f5000422f4443556279fdfb3855ad5e832f1"
+    }
+   ],
+   "state": "retained"
+  }
+ ]
+}

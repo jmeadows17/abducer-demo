@@ -1,0 +1,141 @@
+{
+ "claims": [
+  {
+   "bound_support_sets": [
+    {
+     "argument": "Given T, 2E/T is chi-square with three degrees of freedom. Its first three raw moments are 3, 3·5, and 3·5·7. Rescaling and averaging over T proves the identities.",
+     "evidence": {}
+    }
+   ],
+   "id": "c01",
+   "kind": "proof",
+   "reason": "These identities follow from the supplied momentum density and the law of total expectation.",
+   "statement": "The first three unconditional energy moments equal the corresponding temperature moments multiplied by 3/2, 15/4, and 105/8, respectively.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "Given T, 2E/T is chi-square with three degrees of freedom. Its first three raw moments are 3, 3·5, and 3·5·7. Rescaling and averaging over T proves the identities.",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The Gaussian energy-moment identities convert m01 and m02 into temperature moments 2 and 5, giving variance 5 − 2² = 1.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c02",
+   "kind": "compatibility",
+   "reason": "Every constant-temperature preparation has zero temperature variance.",
+   "statement": "A single population and a pair with equal temperatures are incompatible with the active observations.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The Gaussian energy-moment identities convert m01 and m02 into temperature moments 2 and 5, giving variance 5 − 2² = 1.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The temperature mean 2 forces distinct support points to straddle 2 and fixes the weights in terms of their distances a and b from 2. The variance 1 then forces ab = 1. Positivity of the lower temperature requires a < 2. Substitution verifies both observations for every 0 < a < 2.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c03",
+   "kind": "compatibility",
+   "reason": "The mean, variance, and strict positivity conditions are necessary and sufficient throughout the ordered family.",
+   "statement": "Up to component exchange, the compatible preparations have temperatures 2 − a and 2 + 1/a with respective weights 1/(1+a²) and a²/(1+a²), for exactly 0 < a < 2.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The temperature mean 2 forces distinct support points to straddle 2 and fixes the weights in terms of their distances a and b from 2. The variance 1 then forces ab = 1. Positivity of the lower temperature requires a < 2. Substitution verifies both observations for every 0 < a < 2.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "The family fixed by the two observations has ⟨E³⟩ = (105/8)(14 + 1/a − a). Its limits at the excluded parameter endpoints a = 2 and a = 0 are 2625/16 and +∞, respectively. Continuity and strict decrease give the full open interval.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c04",
+   "kind": "target",
+   "reason": "The third energy moment varies continuously and strictly monotonically across the exhaustive family.",
+   "statement": "The complete supported set of ⟨E³⟩ is (2625/16, +∞).",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "The family fixed by the two observations has ⟨E³⟩ = (105/8)(14 + 1/a − a). Its limits at the excluded parameter endpoints a = 2 and a = 0 are 2625/16 and +∞, respectively. Continuity and strict decrease give the full open interval.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  },
+  {
+   "bound_support_sets": [
+    {
+     "argument": "Distinct values of a give distinct lower temperatures and distinct third energy moments. Each supported third energy moment fixes a by strict monotonicity, and a fixes both temperatures and both weights.",
+     "evidence": {
+      "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+      "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+     }
+    }
+   ],
+   "id": "c05",
+   "kind": "uniqueness",
+   "reason": "The ordered preparations are indexed by an open parameter interval, and their third energy moments are in bijection with that interval.",
+   "statement": "The active observations determine neither a unique preparation nor a unique ⟨E³⟩. An exact target value in the supported set would determine one compatible preparation up to exchange.",
+   "status": "supported",
+   "support_sets": [
+    {
+     "argument": "Distinct values of a give distinct lower temperatures and distinct third energy moments. Each supported third energy moment fixes a by strict monotonicity, and a fixes both temperatures and both weights.",
+     "evidence_ids": [
+      "m01",
+      "m02"
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [],
+ "evidence": {
+  "m01": "sha256:80bf13a6d38867f61c42d5ae5124c56956e438bb0d42807b961083013064eef1",
+  "m02": "sha256:bfee2dce22853c6f8c6704b254eab486e6af67c88663832af313d26e61fca973"
+ },
+ "evidence_update": {
+  "changed_ids": [
+   "m01",
+   "m02"
+  ],
+  "instruction": "Surviving support is not automatic truth. New evidence can defeat a claim; reassess compatibility and uniqueness separately.",
+  "lost_all_support": []
+ },
+ "evidence_version": "sha256:7eb5eb9551da0a32c5b612e0e13e4d81bda41e8595910712839ea1913031d147",
+ "investigations": [],
+ "question_version": "sha256:77530d51cd4eed9a7e8dbcf84f3e50c53f207e5716908adfea97864e547b03aa",
+ "revision": 1,
+ "scientific_truth_verified": false
+}

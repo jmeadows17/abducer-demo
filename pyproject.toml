@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: © 2026 Idiap Research Institute <contact@idiap.ch>
+# SPDX-License-Identifier: MIT
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "abducer-demo"
+version = "1.0.0"
+description = "Abducer demonstration: recorded scientific inquiries, with runtime consequences computed live"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSES/MIT.txt"]
+dependencies = [
+  "gradio==6.9.0",
+  "jsonschema[format]>=4.23,<5",
+]
+
+[project.scripts]
+abducer-demo = "app.run:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3,<9",
+]
+
+[tool.hatch.build.targets.wheel]
+only-include = ["agentic/discovery", "app"]
+exclude = ["app/tests"]
+
+[tool.pytest.ini_options]
+minversion = "8.3"
+testpaths = ["app/tests"]
+addopts = "--strict-config --strict-markers"
+markers = [
+  "timeout: per-test time limit, honoured when pytest-timeout is installed",
+]
